@@ -1,130 +1,147 @@
-# Zouk customer retention
+# Zouk Customer Retention
 
-Rishav Singh · December 2026
+**Rishav Singh · December 2026**
 
-I looked at how Zouk could use purchase history and browsing to find customers worth contacting, choose what to show them, and measure whether messages bring extra profitable orders.
+Most customers in this dataset bought once and did not return. This project looks at which of them are worth contacting, what to show them, and how to find out whether a message makes any difference.
+
+It was prepared as an assignment for Zouk's D2C retention team. All data is synthetic, no messages have been sent, and nothing here describes Zouk's real performance.
+
+**Where to start:** the [presentation](docs/Zouk_Retention_Deck.pdf) covers the full story in 14 slides.
+
+## Recommendation
+
+Begin with a pilot of 5,000 customers in the first week of July, without a new discount. Hold back a similar group at random, compare the two, and expand only the campaigns that bring in extra contribution.
 
 ## What I found
 
-- Of 50,000 customers, 35,224 have exactly one delivered order. 10,637 of them can be contacted now. Most of the rest have been silent for over 260 days.
-- On the latest past test, the model's top 5,000 held 227 of 307 buyers. A most-recent-first list held 178. Among customers we could contact, it was 174 of 240, against 137.
-- The recommended category matched the next purchase for 42.2% of past buyers, and for 35.1% of those we could contact. A best seller matched about 21%.
-- A buy-one-get-one order brings ₹114 after product cost, with no clear repeat advantage.
-- Four campaigns give a week 1 list of 5,000 customers, with 5,002 held back to compare.
-- If messages lift orders by 10%, week 1 brings about ₹7,800 of extra contribution, before shipping, payment and return-handling costs.
+### Most one-order customers should not be messaged now
 
-**What I recommend:** start with a pilot, add no new discount, and expand only what brings extra contribution.
+Of 50,000 customers, 35,224 have exactly one delivered order. Only 10,637 of them can sensibly be contacted at the moment. Most of the others have not ordered for more than 260 days, and no customer in the past data bought again after that point.
 
-*All customers and orders are synthetic. No message has been sent, and no result describes Zouk's real performance.*
+![Customers removed by each contact rule](outputs/figures/11_who_can_be_contacted.png)
 
-**Start here:** [presentation (PDF)](docs/Zouk_Retention_Deck.pdf) · [campaign briefs](docs/) · [validation report](docs/validation_report.md) · [experiment design](docs/experiment_design.md) · [profit model](outputs/commercial/commercial_model.xlsx) · [architecture and roadmap](docs/architecture_and_roadmap.md)
+### The model is better than a simple recency list
 
-AI tools helped plan the work, write the code and draft the documents. I ran every notebook and reviewed the results.
+I tested the model on five past dates, using only what was known on each date. In the most recent test, its top 5,000 customers included 227 of the 307 who went on to buy. A list sorted by most recent purchase included 178.
 
-## Where to put the data
+The advantage holds when the test is limited to customers we could contact: 174 of 240 buyers, against 137.
 
-The assignment files are not included here. Unzip them into `data/`, so the seven CSVs sit in `data/Zouk_Candidate_Package/`. Ignore the extra `__MACOSX` folder.
+![Buyers found by the model and by simpler lists](outputs/figures/07_model_against_baselines.png)
 
-```
+### BOGO orders leave very little margin
+
+A buy-one-get-one order brings in about ₹114 after product cost. A single sling or wallet brings in ₹416 on sale. BOGO buyers do not return noticeably more often either.
+
+BOGO may still be useful for winning new customers or clearing stock, which this data cannot show. I would test it against a one-item offer before suggesting a change.
+
+![Contribution and repeat rate for BOGO orders](outputs/figures/05_bogo.png)
+
+### A plain message is a safer start than a coupon
+
+A message without a discount pays for itself if orders rise by about 4%. With a ₹100 coupon, orders would need to rise by about 20%, because many coupons would go to people who were going to buy anyway.
+
+If messages raised orders by 10%, the first week would bring in about ₹7,800, before shipping, payment and return-handling costs. That is a scenario, not a forecast. The main value of the pilot is learning whether messages work.
+
+![Profit with and without a coupon](outputs/figures/14_profit_scenarios.png)
+
+## The four campaigns
+
+Each customer belongs to only one campaign.
+
+| Campaign | Who it is for | Messaged in week 1 | Held back |
+|---|---|---:|---:|
+| [C1 Second purchase](docs/C1_brief.md) | One order in the past 180 days, not BOGO | 3,200 | 3,200 |
+| [C2 Repeat buyers](docs/C2_brief.md) | Two or more orders, the last within 90 days | 922 | 923 |
+| [C3 BOGO buyers](docs/C3_brief.md) | One BOGO order in the past 180 days | 292 | 293 |
+| [C4 Closing window](docs/C4_brief.md) | One order, 181 to 230 days ago | 586 | 586 |
+| **Total** | | **5,000** | **5,002** |
+
+The recommended product is one the customer recently viewed or, if there is none, a category that people often buy next, in the same print where possible. Among past buyers we could have contacted, the recommended category was right 35% of the time and the exact product 16%. Showing everyone the best seller would have been right 21% and 1% of the time.
+
+### A note on the held-back customers
+
+The 5,002 held-back customers are good prospects who were left out at random, so the effect of the messages can be measured. They do not appear in `activation_week1.csv`, so that list alone does not show how well the ranking works. The full ranking is in `customer_decisions.csv`, under `repeat_probability_30d`.
+
+Of these customers, 4,079 have one order and are marked "Hold out" in the decision file. The other 923 are repeat buyers and are listed in `outputs/experiment/group_assignment.csv`.
+
+## Where to find each deliverable
+
+| Deliverable | Location |
+|---|---|
+| Presentation | [PDF](docs/Zouk_Retention_Deck.pdf) · [PowerPoint](docs/Zouk_Retention_Deck.pptx) |
+| Decision for every one-order customer | [`customer_decisions.csv`](outputs/customer_decisions.csv) |
+| Week 1 contact list | [`activation_week1.csv`](outputs/activation_week1.csv) |
+| Insight register | [`insight_register.csv`](outputs/insight_register.csv) |
+| Data quality summary | [`data_quality_summary.csv`](outputs/data_quality_summary.csv) |
+| Campaign briefs | [`docs/`](docs/) |
+| Campaign audiences and 30-day plan | [`outputs/campaigns/`](outputs/campaigns/) |
+| Validation results | [Report](docs/validation_report.md) · [Data](outputs/validation/) |
+| Experiment design | [Report](docs/experiment_design.md) · [Data](outputs/experiment/) |
+| Commercial model | [`commercial_model.xlsx`](outputs/commercial/commercial_model.xlsx) |
+| Architecture and six-month roadmap | [Report](docs/architecture_and_roadmap.md) |
+| Notebooks | [`notebooks/`](notebooks/) |
+
+### Blank cells in the decision file
+
+- `engagement_date` and `channel` are blank when no message is planned.
+- `campaign_id` is blank when the customer does not currently qualify for a campaign.
+- `incentive` is blank when no message is planned for week 1. "No incentive" means a message without a discount.
+- `suppression_reason` is blank only for customers who receive a message in week 1.
+
+Customers waiting for week 2 have a provisional date of 8 July 2026. The priority score is 0 for anyone who should not be contacted. The 922 repeat buyers in the week 1 list are not in the decision file, which covers one-order customers only.
+
+## Running the project
+
+You will need Python 3.12. The assignment data is not included in this repository.
+
+**1. Add the data.** From the project folder, unzip the assignment into `data/`, so the seven CSV files are in `data/Zouk_Candidate_Package/`.
+
+```bash
 unzip ~/Downloads/Zouk_Candidate_Package.zip -d data
 ```
 
-## Setup
+**2. Install the libraries.**
 
-You need Python 3.12. On an M1 Mac, use macOS 12 or later.
-
-```
+```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## Run everything
+**3. Run the three notebooks.** This takes about two minutes. Each notebook checks its own results and stops if something is wrong.
 
-From the project folder:
-
-```
+```bash
 jupyter nbconvert --to notebook --execute --inplace notebooks/0*.ipynb
 ```
 
-This takes about two minutes. It runs the three notebooks in order and stops at the first error. Each notebook ends with a list of checks that must all say PASS.
+To use a newer export, replace the CSV files and update `as_of_date`, `movement_date`, `week1_start` and `week1_end` in `config.yaml`. The last date in `test_dates` should be 42 days before `as_of_date`.
 
-**For a new date:** put the new CSVs in `data/`, then change `as_of_date`, `movement_date`, `week1_start` and `week1_end` in `config.yaml`. The last date in `test_dates` should be `as_of_date` minus 42 days. Run the same command.
+### Checking the July predictions
 
-## Check the predictions against July
+Once July orders are available, this command compares them with the predictions:
 
-```
+```bash
 python check_july.py --orders data/july_orders.csv --items data/july_order_items.csv
 ```
 
-The files need the same columns as `orders.csv` and `order_items.csv`. The items file is optional. The script prints real against predicted buyers, buyers in the top 1,000 and 5,000, results by segment, and how often the picks were right. It saves `outputs/july_check.csv`.
+The files need the same columns as `orders.csv` and `order_items.csv`. The items file is optional.
 
-To try it today on a past date where the answer is known:
+The script can also be tried on a past date where the outcome is known. It should report 307 buyers, with 134 in the top 1,000 and 227 in the top 5,000.
 
-```
+```bash
 python check_july.py --orders data/Zouk_Candidate_Package/orders.csv --decisions outputs/validation/scores_2026-05-19.csv
 ```
 
-It should report 307 buyers, 134 in the top 1,000 and 227 in the top 5,000.
+## Limitations
 
-## Where each deliverable is
+- **Likely to buy does not mean influenced by a message.** The model finds likely buyers. Only the comparison with the held-back group can show whether messages bring extra orders.
+- **The first week is a small test.** It can reliably detect a rise in orders of about 32% or more, so a smaller but still profitable effect could be missed.
+- **The July estimate is uncertain.** The model expects about 332 buyers. It has recently been too optimistic about customers who are browsing, and allowing for that gives about 302.
+- **Some patterns are unusually neat.** The sharp stop after 260 days probably comes from how the data was generated, and should be measured again on real customers.
+- **Contact history is only partly covered.** Anyone messaged in the previous 7 days is left out. However, 35 people in the week 1 list received the old welcome message 8 to 13 days before their planned date.
+- **Only the first week of the test is built.** Running it every week would require a record of past groups and messages, as described in the [architecture report](docs/architecture_and_roadmap.md).
 
-| The brief asks for | File |
-|---|---|
-| Presentation | `docs/Zouk_Retention_Deck.pptx`, and the same as a PDF |
-| Notebooks and dependencies | `notebooks/`, `requirements.txt`, `config.yaml` |
-| Insight register | `outputs/insight_register.csv` |
-| Data quality summary | `outputs/data_quality_summary.csv` |
-| Customer decisions, one row per one-order customer | `outputs/customer_decisions.csv` |
-| Week 1 list | `outputs/activation_week1.csv` |
-| Four campaign briefs | `docs/C1_brief.md` to `docs/C4_brief.md` |
-| Four audience files | `outputs/campaigns/C1_audience.csv` to `C4_audience.csv` |
-| 30-day plan | `outputs/campaigns/30_day_plan.csv` |
-| Validation results | `docs/validation_report.md`, `outputs/validation/` |
-| Experiment design | `docs/experiment_design.md`, `outputs/experiment/` |
-| Commercial model | `outputs/commercial/commercial_model.xlsx` |
-| Architecture and roadmap | `docs/architecture_and_roadmap.md` |
+## Use of AI
 
-Other files:
-
-| File | What it holds |
-|---|---|
-| `outputs/customer_scores_detail.csv` | Model rank, recency rank and two backup picks for every one-order customer |
-| `outputs/campaigns/campaign_summary.csv` | The facts behind the four briefs |
-| `outputs/extra_checks.csv` | Four checks: cohorts, baskets, loyalty points and returns |
-| `outputs/segment_movement.csv` | How customers moved between segments in June |
-| `outputs/key_numbers.csv` | Every headline number used in the documents |
-| `outputs/figures/` | Charts |
-| `models/` | The saved model and the next-category map |
-
-## Why some good prospects are not in the week 1 list
-
-5,002 good prospects are held back at random as a no-contact control group. In `customer_decisions.csv` the 4,079 of them with one order have the action "Hold out". The other 923 are repeat buyers, listed in `outputs/experiment/group_assignment.csv`. None of them appear in `activation_week1.csv`.
-
-So please do not judge the ranking by the week 1 list alone, because half of the best prospects are missing from it on purpose. The full ranking is `repeat_probability_30d` in `customer_decisions.csv`.
-
-## Which cells can be blank, and why
-
-| Column | Blank when |
-|---|---|
-| `engagement_date`, `channel` | No message is planned: held back, left alone, waiting after a recent message, or not to be contacted |
-| `campaign_id` | The customer is not eligible for a campaign now |
-| `incentive` | No message is planned in week 1 |
-| `suppression_reason` | The customer gets a message in week 1 |
-
-- "No incentive" means a message with no discount. A blank means no message.
-- For customers waiting for week 2, `engagement_date` is 2026-07-08. That date is provisional.
-- `priority_score` is 0 for anyone who cannot be contacted. The probability still shows how likely they are to buy.
-- `activation_week1.csv` also includes 922 repeat buyers. They are not in the decision file because they have more than one order.
-
-## Known limits
-
-- **No proof that messages work.** The only past campaign shows no clear effect. The model finds likely buyers, not people who respond to a message.
-- **Week 1 is a small test.** It can only detect a lift of about 32% or more.
-- **The model guesses too high for people who are browsing.** It expects 332 buyers in July, or about 302 if browsing stays as weak as it has been.
-- **Some patterns look built in,** such as the hard stop at day 260. They must be measured again on real data.
-- **Profit leaves out the cost of shipping, payment processing and handling returns,** which the data does not give.
-- **Contact history is partly covered.** Anyone messaged in the last 7 days waits. 35 people in the week 1 list had the old welcome message 8 to 13 days before their July date. A shared limit across all campaigns needs the full send history.
-- **Only week 1 of the test is built.** Weekly use needs a memory of past groups and messages.
-- **Channel is a test idea.** Nothing in the data shows whether WhatsApp or email works better.
+I used AI tools to help plan the work, write the code and draft the documents. I ran every notebook and reviewed the results.
