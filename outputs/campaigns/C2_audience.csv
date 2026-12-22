@@ -1,0 +1,1846 @@
+customer_id,campaign_id,group,week,scheduled_date,channel,priority_score,recommended_category,recommended_sku,backup_1_category,backup_1_sku,backup_2_category,backup_2_sku
+C005826,C2,message,Week 1,2026-07-01,WhatsApp,266.12,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C017712,C2,message,Week 1,2026-07-01,WhatsApp,244.58,Travel Duffel,S0719,Laptop Bag,S0829,Daypack,S1019
+C039514,C2,message,Week 1,2026-07-01,WhatsApp,228.65,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C034588,C2,message,Week 1,2026-07-01,WhatsApp,225.17,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C014842,C2,message,Week 1,2026-07-01,WhatsApp,211.25,Office Bag,S0023,Handbag,S0503,Everyday Tote,S0303
+C005082,C2,message,Week 1,2026-07-01,WhatsApp,209.91,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C014336,C2,message,Week 1,2026-07-01,WhatsApp,209.91,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C018001,C2,message,Week 1,2026-07-01,WhatsApp,209.91,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C040964,C2,message,Week 1,2026-07-01,WhatsApp,209.91,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C003981,C2,message,Week 1,2026-07-01,WhatsApp,204.29,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C019136,C2,message,Week 1,2026-07-01,WhatsApp,204.29,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C004717,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0519,Office Bag,S0021,Everyday Tote,S0301
+C008330,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C018822,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C020274,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C033726,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C035277,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C039500,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C045710,C2,message,Week 1,2026-07-01,WhatsApp,197.32,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C011918,C2,message,Week 1,2026-07-01,WhatsApp,194.51,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C021219,C2,message,Week 1,2026-07-01,WhatsApp,194.51,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C027961,C2,message,Week 1,2026-07-01,WhatsApp,194.51,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C035595,C2,message,Week 1,2026-07-01,WhatsApp,194.51,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C043326,C2,message,Week 1,2026-07-01,WhatsApp,194.51,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C049922,C2,message,Week 1,2026-07-01,WhatsApp,194.51,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C031660,C2,message,Week 1,2026-07-01,WhatsApp,187.88,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C044764,C2,message,Week 1,2026-07-01,WhatsApp,187.88,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C000205,C2,message,Week 1,2026-07-01,WhatsApp,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C019628,C2,message,Week 1,2026-07-01,WhatsApp,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C027459,C2,message,Week 1,2026-07-01,WhatsApp,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C043856,C2,message,Week 1,2026-07-01,WhatsApp,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C049415,C2,message,Week 1,2026-07-01,Email,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C024805,C2,message,Week 1,2026-07-01,WhatsApp,184.57,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C019375,C2,message,Week 1,2026-07-01,WhatsApp,181.58,Laptop Bag,S0808,Flap Sling,S0118,Wallet,S0208
+C027858,C2,message,Week 1,2026-07-01,WhatsApp,181.58,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C005430,C2,message,Week 1,2026-07-01,WhatsApp,180.91,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C024205,C2,message,Week 1,2026-07-01,WhatsApp,180.91,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C030503,C2,message,Week 1,2026-07-01,WhatsApp,180.91,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C035521,C2,message,Week 1,2026-07-01,WhatsApp,180.91,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C044296,C2,message,Week 1,2026-07-01,WhatsApp,180.91,Handbag,S0504,Everyday Tote,S0310,Flap Sling,S0120
+C010077,C2,message,Week 1,2026-07-01,WhatsApp,177.93,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C029025,C2,message,Week 1,2026-07-01,WhatsApp,177.93,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C035544,C2,message,Week 1,2026-07-01,WhatsApp,177.93,Handbag,S0503,Flap Sling,S0113,Pouch,S0913
+C038779,C2,message,Week 1,2026-07-01,WhatsApp,177.93,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C003343,C2,message,Week 1,2026-07-01,Email,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C016341,C2,message,Week 1,2026-07-01,WhatsApp,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C022246,C2,message,Week 1,2026-07-01,WhatsApp,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C037093,C2,message,Week 1,2026-07-01,WhatsApp,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C043064,C2,message,Week 1,2026-07-01,WhatsApp,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0200
+C043704,C2,message,Week 1,2026-07-01,WhatsApp,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C020889,C2,message,Week 1,2026-07-01,WhatsApp,167.98,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C029760,C2,message,Week 1,2026-07-01,WhatsApp,166.01,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C003067,C2,message,Week 1,2026-07-01,Email,164.68,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C025845,C2,message,Week 1,2026-07-01,WhatsApp,164.68,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C008984,C2,message,Week 1,2026-07-01,Email,162.53,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C029566,C2,message,Week 1,2026-07-01,WhatsApp,162.25,Travel Duffel,S0724,Laptop Bag,S0804,Daypack,S1004
+C026874,C2,message,Week 1,2026-07-01,WhatsApp,158.78,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C017283,C2,message,Week 1,2026-07-01,WhatsApp,158.05,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C008336,C2,message,Week 1,2026-07-01,WhatsApp,157.05,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C010807,C2,message,Week 1,2026-07-01,WhatsApp,157.05,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C015015,C2,message,Week 1,2026-07-01,WhatsApp,157.05,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C019508,C2,message,Week 1,2026-07-01,WhatsApp,157.05,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C025807,C2,message,Week 1,2026-07-01,WhatsApp,157.05,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C034566,C2,message,Week 1,2026-07-01,WhatsApp,157.05,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C027337,C2,message,Week 1,2026-07-01,WhatsApp,156.39,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C002972,C2,message,Week 1,2026-07-01,WhatsApp,155.38,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C009928,C2,message,Week 1,2026-07-01,WhatsApp,155.38,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C018651,C2,message,Week 1,2026-07-01,WhatsApp,155.38,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C026018,C2,message,Week 1,2026-07-01,WhatsApp,155.38,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C033864,C2,message,Week 1,2026-07-01,WhatsApp,155.38,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C049069,C2,message,Week 1,2026-07-01,WhatsApp,155.38,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C029370,C2,message,Week 1,2026-07-01,WhatsApp,153.9,Everyday Tote,S0314,Flap Sling,S0124,Wallet,S0224
+C021205,C2,message,Week 1,2026-07-01,Email,151.43,Handbag,S0522,Bucket Bag,S1122,Wallet,S0212
+C023745,C2,message,Week 1,2026-07-01,WhatsApp,151.43,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C038189,C2,message,Week 1,2026-07-01,WhatsApp,151.43,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C001745,C2,message,Week 1,2026-07-01,WhatsApp,151.09,Handbag,S0505,Flap Sling,S0105,Pouch,S0905
+C019363,C2,message,Week 1,2026-07-01,WhatsApp,150.1,Office Bag,S0000,Handbag,S0500,Everyday Tote,S0310
+C003994,C2,message,Week 1,2026-07-01,WhatsApp,147.43,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C004823,C2,message,Week 1,2026-07-01,WhatsApp,147.43,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C012538,C2,message,Week 1,2026-07-01,WhatsApp,147.43,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C042484,C2,message,Week 1,2026-07-01,WhatsApp,147.43,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C000744,C2,message,Week 1,2026-07-01,WhatsApp,146.95,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C013448,C2,message,Week 1,2026-07-01,WhatsApp,146.95,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C030214,C2,message,Week 1,2026-07-01,WhatsApp,146.95,Laptop Bag,S0802,Flap Sling,S0122,Wallet,S0212
+C035012,C2,message,Week 1,2026-07-01,WhatsApp,146.95,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C022196,C2,message,Week 1,2026-07-01,Email,145.42,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C006925,C2,message,Week 1,2026-07-01,WhatsApp,143.12,Daypack,S1001,Travel Duffel,S0721,Laptop Bag,S0801
+C030573,C2,message,Week 1,2026-07-01,WhatsApp,137.5,Office Bag,S0007,Handbag,S0517,Everyday Tote,S0307
+C047199,C2,message,Week 1,2026-07-01,WhatsApp,136.36,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C014396,C2,message,Week 1,2026-07-01,WhatsApp,134.28,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C021426,C2,message,Week 1,2026-07-01,WhatsApp,134.28,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C041421,C2,message,Week 1,2026-07-01,WhatsApp,134.28,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C004325,C2,message,Week 1,2026-07-01,WhatsApp,134.18,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C006069,C2,message,Week 1,2026-07-01,WhatsApp,134.18,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C015922,C2,message,Week 1,2026-07-01,WhatsApp,134.18,Everyday Tote,S0305,Flap Sling,S0115,Wallet,S0225
+C045996,C2,message,Week 1,2026-07-01,WhatsApp,134.18,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0225
+C000377,C2,message,Week 1,2026-07-01,WhatsApp,132.5,Flap Sling,S0101,Handbag,S0515,Bucket Bag,S1125
+C014755,C2,message,Week 1,2026-07-01,Email,130.21,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C041879,C2,message,Week 1,2026-07-01,WhatsApp,130.21,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C000390,C2,message,Week 1,2026-07-01,WhatsApp,127.23,Everyday Tote,S0320,Handbag,S0527,Flap Sling,S0117
+C003951,C2,message,Week 1,2026-07-01,Email,126.22,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C012774,C2,message,Week 1,2026-07-01,Email,126.22,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C024944,C2,message,Week 1,2026-07-01,WhatsApp,126.22,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0201
+C049761,C2,message,Week 1,2026-07-01,WhatsApp,126.22,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C006047,C2,message,Week 1,2026-07-01,WhatsApp,125.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C013652,C2,message,Week 1,2026-07-01,Email,125.15,Laptop Bag,S0800,Flap Sling,S0106,Everyday Tote,S0306
+C023373,C2,message,Week 1,2026-07-01,WhatsApp,125.15,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C033655,C2,message,Week 1,2026-07-01,Email,125.15,Laptop Bag,S0800,Flap Sling,S0100,Wallet,S0220
+C045757,C2,message,Week 1,2026-07-01,Email,125.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C047289,C2,message,Week 1,2026-07-01,WhatsApp,125.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C042256,C2,message,Week 1,2026-07-01,WhatsApp,123.89,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C001814,C2,message,Week 1,2026-07-01,WhatsApp,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C020002,C2,message,Week 1,2026-07-01,WhatsApp,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C022266,C2,message,Week 1,2026-07-01,WhatsApp,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C024020,C2,message,Week 1,2026-07-01,WhatsApp,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C028163,C2,message,Week 1,2026-07-01,WhatsApp,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C043685,C2,message,Week 1,2026-07-01,WhatsApp,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C043998,C2,message,Week 1,2026-07-01,WhatsApp,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C027812,C2,message,Week 1,2026-07-01,WhatsApp,123.27,Office Bag,S0008,Handbag,S0508,Everyday Tote,S0308
+C012097,C2,message,Week 1,2026-07-01,WhatsApp,122.1,Travel Duffel,S0727,Laptop Bag,S0807,Daypack,S1017
+C006722,C2,message,Week 1,2026-07-01,WhatsApp,121.79,Laptop Bag,S0829,Flap Sling,S0105,Wallet,S0229
+C041672,C2,message,Week 1,2026-07-01,WhatsApp,121.79,Laptop Bag,S0829,Flap Sling,S0129,Wallet,S0219
+C006095,C2,message,Week 1,2026-07-01,WhatsApp,120.1,Everyday Tote,S0312,Flap Sling,S0117,Wallet,S0207
+C014017,C2,message,Week 1,2026-07-01,WhatsApp,120.1,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C047305,C2,message,Week 1,2026-07-01,WhatsApp,120.1,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C039394,C2,message,Week 1,2026-07-01,WhatsApp,117.92,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C040476,C2,message,Week 1,2026-07-01,WhatsApp,117.92,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C012802,C2,message,Week 1,2026-07-01,Email,117.62,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C014715,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C015214,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C017342,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C020748,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C026855,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C030690,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C033568,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C038904,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C048614,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C049816,C2,message,Week 1,2026-07-01,WhatsApp,117.62,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C040333,C2,message,Week 1,2026-07-01,Email,117.43,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C016222,C2,message,Week 1,2026-07-01,WhatsApp,115.94,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C016762,C2,message,Week 1,2026-07-01,WhatsApp,115.94,Handbag,S0527,Flap Sling,S0117,Pouch,S0927
+C023579,C2,message,Week 1,2026-07-01,WhatsApp,115.94,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C026312,C2,message,Week 1,2026-07-01,WhatsApp,115.94,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C044065,C2,message,Week 1,2026-07-01,WhatsApp,115.94,Handbag,S0527,Flap Sling,S0117,Pouch,S0927
+C003721,C2,message,Week 1,2026-07-01,WhatsApp,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C015603,C2,message,Week 1,2026-07-01,WhatsApp,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C026115,C2,message,Week 1,2026-07-01,Email,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C029908,C2,message,Week 1,2026-07-01,WhatsApp,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C032006,C2,message,Week 1,2026-07-01,WhatsApp,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C034334,C2,message,Week 1,2026-07-01,WhatsApp,115.62,Everyday Tote,S0308,Flap Sling,S0118,Wallet,S0208
+C037627,C2,message,Week 1,2026-07-01,Email,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C012566,C2,message,Week 1,2026-07-01,WhatsApp,114.95,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C007787,C2,message,Week 1,2026-07-01,WhatsApp,114.07,Travel Duffel,S0720,Laptop Bag,S0800,Daypack,S1000
+C002859,C2,message,Week 1,2026-07-01,WhatsApp,112.63,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C018585,C2,message,Week 1,2026-07-01,WhatsApp,112.63,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C011913,C2,message,Week 1,2026-07-01,WhatsApp,111.97,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C020418,C2,message,Week 1,2026-07-01,Email,111.97,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C025085,C2,message,Week 1,2026-07-01,WhatsApp,111.97,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C042858,C2,message,Week 1,2026-07-01,WhatsApp,111.97,Handbag,S0518,Flap Sling,S0128,Pouch,S0908
+C049451,C2,message,Week 1,2026-07-01,WhatsApp,111.37,Bucket Bag,S1127,Handbag,S0500,Wallet,S0220
+C000749,C2,message,Week 1,2026-07-01,WhatsApp,110.09,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C007129,C2,message,Week 1,2026-07-01,WhatsApp,110.09,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C043253,C2,message,Week 1,2026-07-01,Email,110.09,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C046362,C2,message,Week 1,2026-07-01,WhatsApp,110.09,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C025026,C2,message,Week 1,2026-07-01,WhatsApp,109.99,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C040542,C2,message,Week 1,2026-07-01,WhatsApp,108.21,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C001244,C2,message,Week 1,2026-07-01,WhatsApp,107.81,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C009043,C2,message,Week 1,2026-07-01,WhatsApp,107.81,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C012123,C2,message,Week 1,2026-07-01,WhatsApp,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C019316,C2,message,Week 1,2026-07-01,WhatsApp,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C028382,C2,message,Week 1,2026-07-01,WhatsApp,107.81,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C031473,C2,message,Week 1,2026-07-01,WhatsApp,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C034390,C2,message,Week 1,2026-07-01,WhatsApp,106.81,Everyday Tote,S0315,Handbag,S0516,Flap Sling,S0106
+C042286,C2,message,Week 1,2026-07-01,WhatsApp,106.81,Everyday Tote,S0315,Flap Sling,S0105,Wallet,S0215
+C015425,C2,message,Week 1,2026-07-01,WhatsApp,106.02,Handbag,S0503,Bucket Bag,S1103,Wallet,S0223
+C022836,C2,message,Week 1,2026-07-01,WhatsApp,106.02,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C026216,C2,message,Week 1,2026-07-01,WhatsApp,106.02,Handbag,S0503,Flap Sling,S0123,Pouch,S0903
+C032009,C2,message,Week 1,2026-07-01,WhatsApp,106.02,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C041278,C2,message,Week 1,2026-07-01,WhatsApp,106.02,Handbag,S0503,Bucket Bag,S1103,Wallet,S0223
+C000167,C2,message,Week 1,2026-07-01,WhatsApp,105.13,Everyday Tote,S0310,Handbag,S0519,Bucket Bag,S1109
+C001171,C2,message,Week 1,2026-07-01,WhatsApp,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C010623,C2,message,Week 1,2026-07-01,WhatsApp,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C020844,C2,message,Week 1,2026-07-01,WhatsApp,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C032213,C2,message,Week 1,2026-07-01,Email,105.13,Everyday Tote,S0318,Flap Sling,S0128,Wallet,S0208
+C037293,C2,message,Week 1,2026-07-01,WhatsApp,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C017675,C2,message,Week 1,2026-07-01,Email,103.44,Everyday Tote,S0311,Flap Sling,S0111,Wallet,S0211
+C036288,C2,message,Week 1,2026-07-01,WhatsApp,100.07,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C024217,C2,message,Week 1,2026-07-01,WhatsApp,98.89,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C031721,C2,message,Week 1,2026-07-01,WhatsApp,98.89,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C025593,C2,message,Week 1,2026-07-01,WhatsApp,98.39,Everyday Tote,S0319,Flap Sling,S0129,Wallet,S0219
+C039241,C2,message,Week 1,2026-07-01,WhatsApp,98.39,Everyday Tote,S0319,Flap Sling,S0109,Wallet,S0219
+C007195,C2,message,Week 1,2026-07-01,WhatsApp,96.81,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C015611,C2,message,Week 1,2026-07-01,WhatsApp,96.81,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C047737,C2,message,Week 1,2026-07-01,WhatsApp,96.81,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C011861,C2,message,Week 1,2026-07-01,WhatsApp,94.13,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C014193,C2,message,Week 1,2026-07-01,WhatsApp,93.53,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C023203,C2,message,Week 1,2026-07-01,WhatsApp,93.53,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C031260,C2,message,Week 1,2026-07-01,WhatsApp,93.53,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C042983,C2,message,Week 1,2026-07-01,WhatsApp,93.53,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C041520,C2,message,Week 1,2026-07-01,WhatsApp,93.38,Wallet,S0225,Everyday Tote,S0308,Flap Sling,S0128
+C009026,C2,message,Week 1,2026-07-01,WhatsApp,93.14,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C001707,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C006927,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C016854,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C018446,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C029149,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C034288,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0304,Flap Sling,S0104,Wallet,S0224
+C038946,C2,message,Week 1,2026-07-01,Email,92.54,Everyday Tote,S0304,Flap Sling,S0104,Wallet,S0224
+C044058,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0309,Flap Sling,S0129,Wallet,S0219
+C045947,C2,message,Week 1,2026-07-01,WhatsApp,92.54,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C006026,C2,message,Week 1,2026-07-01,WhatsApp,91.65,Everyday Tote,S0314,Flap Sling,S0104,Wallet,S0224
+C027568,C2,message,Week 1,2026-07-01,WhatsApp,91.65,Everyday Tote,S0314,Laptop Bag,S0829,Flap Sling,S0109
+C007991,C2,message,Week 1,2026-07-01,WhatsApp,91.15,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C008972,C2,message,Week 1,2026-07-01,WhatsApp,91.15,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C028359,C2,message,Week 1,2026-07-01,WhatsApp,91.15,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C004324,C2,message,Week 1,2026-07-01,Email,90.17,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C029569,C2,message,Week 1,2026-07-01,WhatsApp,90.17,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C048083,C2,message,Week 1,2026-07-01,WhatsApp,89.97,Handbag,S0505,Bucket Bag,S1125,Wallet,S0225
+C003568,C2,message,Week 1,2026-07-01,WhatsApp,89.37,Office Bag,S0000,Handbag,S0500,Everyday Tote,S0310
+C000650,C2,message,Week 1,2026-07-01,WhatsApp,88.18,Handbag,S0509,Bucket Bag,S1109,Wallet,S0219
+C007887,C2,message,Week 1,2026-07-01,WhatsApp,88.17,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C008186,C2,message,Week 1,2026-07-01,Email,88.17,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C039895,C2,message,Week 1,2026-07-01,WhatsApp,88.17,Flap Sling,S0124,Everyday Tote,S0314,Wallet,S0224
+C042225,C2,message,Week 1,2026-07-01,WhatsApp,88.17,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C001518,C2,message,Week 1,2026-07-01,Email,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C011554,C2,message,Week 1,2026-07-01,WhatsApp,81.84,Office Bag,S0005,Laptop Bag,S0802,Flap Sling,S0102
+C038881,C2,message,Week 1,2026-07-01,WhatsApp,81.84,Office Bag,S0007,Handbag,S0504,Flap Sling,S0124
+C005051,C2,message,Week 1,2026-07-01,WhatsApp,79.85,Everyday Tote,S0316,Flap Sling,S0105,Wallet,S0215
+C001512,C2,message,Week 1,2026-07-01,WhatsApp,79.45,Flap Sling,S0115,Everyday Tote,S0310,Wallet,S0220
+C017730,C2,message,Week 1,2026-07-01,WhatsApp,79.45,Flap Sling,S0115,Everyday Tote,S0306,Wallet,S0216
+C037582,C2,message,Week 1,2026-07-01,WhatsApp,78.85,Flap Sling,S0101,Laptop Bag,S0816,Wallet,S0216
+C011216,C2,message,Week 1,2026-07-01,WhatsApp,75.29,Flap Sling,S0110,Everyday Tote,S0303,Wallet,S0203
+C046475,C2,message,Week 1,2026-07-01,WhatsApp,75.09,Everyday Tote,S0301,Handbag,S0527,Flap Sling,S0117
+C010505,C2,message,Week 1,2026-07-01,WhatsApp,62.1,Flap Sling,S0103,Handbag,S0516,Pouch,S0916
+C026794,C2,message,Week 1,2026-07-01,WhatsApp,62.1,Flap Sling,S0103,Everyday Tote,S0304,Wallet,S0224
+C044112,C2,message,Week 1,2026-07-01,WhatsApp,52.47,Wallet,S0212,Office Bag,S0021,Handbag,S0511
+C021503,C2,message,Week 1,2026-07-01,WhatsApp,50.5,Wallet,S0223,Laptop Bag,S0813,Flap Sling,S0113
+C009497,C2,message,Week 1,2026-07-01,WhatsApp,45.73,Wallet,S0200,Handbag,S0512,Bucket Bag,S1122
+C044042,C2,message,Week 1,2026-07-01,WhatsApp,44.45,Wallet,S0210,Handbag,S0500,Bucket Bag,S1100
+C022027,C2,message,Week 1,2026-07-01,WhatsApp,36.46,Bucket Bag,S1122,Everyday Tote,S0306,Flap Sling,S0106
+C036721,C2,message,Week 1,2026-07-01,WhatsApp,34.95,Handbag,S0511,Flap Sling,S0124,Pouch,S0914
+C021974,C2,message,Week 1,2026-07-01,Email,33.75,Office Bag,S0006,Laptop Bag,S0807,Flap Sling,S0117
+C016066,C2,message,Week 1,2026-07-01,WhatsApp,32.77,Everyday Tote,S0318,Flap Sling,S0102,Wallet,S0212
+C013477,C2,message,Week 1,2026-07-01,WhatsApp,31.44,Everyday Tote,S0322,Laptop Bag,S0829,Flap Sling,S0109
+C031572,C2,message,Week 1,2026-07-01,Email,31.19,Bucket Bag,S1114,Handbag,S0508,Wallet,S0208
+C010631,C2,message,Week 1,2026-07-01,WhatsApp,30.63,Everyday Tote,S0319,Handbag,S0503,Flap Sling,S0113
+C003765,C2,message,Week 1,2026-07-01,WhatsApp,29.63,Everyday Tote,S0319,Flap Sling,S0113,Wallet,S0203
+C002394,C2,message,Week 1,2026-07-01,WhatsApp,29.27,Office Bag,S0010,Laptop Bag,S0808,Flap Sling,S0128
+C004263,C2,message,Week 1,2026-07-01,WhatsApp,29.08,Handbag,S0500,Everyday Tote,S0310,Flap Sling,S0120
+C040886,C2,message,Week 1,2026-07-01,WhatsApp,28.76,Everyday Tote,S0309,Office Bag,S0003,Handbag,S0503
+C047843,C2,message,Week 1,2026-07-01,WhatsApp,28.76,Everyday Tote,S0304,Handbag,S0512,Flap Sling,S0102
+C031257,C2,message,Week 1,2026-07-01,WhatsApp,28.48,Everyday Tote,S0314,Travel Duffel,S0715,Laptop Bag,S0825
+C010338,C2,message,Week 1,2026-07-01,WhatsApp,28.01,Handbag,S0522,Everyday Tote,S0307,Flap Sling,S0117
+C048269,C2,message,Week 1,2026-07-01,WhatsApp,27.95,Handbag,S0505,Everyday Tote,S0312,Flap Sling,S0102
+C022054,C2,message,Week 1,2026-07-01,Email,27.83,Everyday Tote,S0309,Handbag,S0527,Bucket Bag,S1127
+C035614,C2,message,Week 1,2026-07-01,WhatsApp,27.4,Flap Sling,S0120,Handbag,S0508,Pouch,S0908
+C029534,C2,message,Week 1,2026-07-01,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0105,Wallet,S0215
+C040756,C2,message,Week 1,2026-07-01,WhatsApp,26.36,Everyday Tote,S0303,Handbag,S0512,Bucket Bag,S1122
+C017578,C2,message,Week 1,2026-07-01,WhatsApp,25.26,Bucket Bag,S1117,Everyday Tote,S0306,Flap Sling,S0106
+C019994,C2,message,Week 1,2026-07-01,Email,24.73,Everyday Tote,S0306,Laptop Bag,S0813,Flap Sling,S0113
+C025799,C2,message,Week 1,2026-07-01,WhatsApp,24.73,Everyday Tote,S0305,Flap Sling,S0128,Wallet,S0208
+C035710,C2,message,Week 1,2026-07-01,WhatsApp,23.51,Accessories,S1409,Travel Duffel,S0719,Laptop Bag,S0829
+C021103,C2,message,Week 1,2026-07-01,WhatsApp,23.27,Flap Sling,S0110,Everyday Tote,S0301,Wallet,S0211
+C035799,C2,message,Week 1,2026-07-01,WhatsApp,23.21,Everyday Tote,S0301,Flap Sling,S0105,Wallet,S0215
+C023842,C2,message,Week 1,2026-07-01,WhatsApp,22.04,Everyday Tote,S0312,Handbag,S0515,Bucket Bag,S1125
+C018775,C2,message,Week 1,2026-07-01,WhatsApp,21.23,Flap Sling,S0104,Handbag,S0508,Bucket Bag,S1108
+C010814,C2,message,Week 1,2026-07-01,WhatsApp,20.72,Flap Sling,S0107,Everyday Tote,S0309,Wallet,S0219
+C028245,C2,message,Week 1,2026-07-01,WhatsApp,19.3,Flap Sling,S0118,Everyday Tote,S0303,Wallet,S0203
+C017963,C2,message,Week 1,2026-07-01,WhatsApp,13.09,Pouch,S0911,Handbag,S0512,Flap Sling,S0102
+C003446,C2,message,Week 1,2026-07-01,WhatsApp,11.9,Wallet,S0214,Office Bag,S0019,Handbag,S0519
+C004947,C2,message,Week 1,2026-07-01,WhatsApp,10.84,Wallet,S0207,Everyday Tote,S0305,Flap Sling,S0105
+C019589,C2,message,Week 1,2026-07-02,WhatsApp,87.78,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0203
+C024488,C2,message,Week 1,2026-07-02,WhatsApp,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C031935,C2,message,Week 1,2026-07-02,WhatsApp,87.78,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0203
+C034202,C2,message,Week 1,2026-07-02,WhatsApp,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C046074,C2,message,Week 1,2026-07-02,WhatsApp,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C001197,C2,message,Week 1,2026-07-02,WhatsApp,87.49,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C025752,C2,message,Week 1,2026-07-02,WhatsApp,87.49,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C027959,C2,message,Week 1,2026-07-02,WhatsApp,87.49,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C041048,C2,message,Week 1,2026-07-02,Email,87.49,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C001282,C2,message,Week 1,2026-07-02,WhatsApp,86.58,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C013866,C2,message,Week 1,2026-07-02,WhatsApp,86.58,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C026416,C2,message,Week 1,2026-07-02,WhatsApp,86.58,Flap Sling,S0105,Everyday Tote,S0315,Wallet,S0215
+C037544,C2,message,Week 1,2026-07-02,WhatsApp,86.58,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0225
+C021686,C2,message,Week 1,2026-07-02,WhatsApp,85.61,Handbag,S0517,Bucket Bag,S1127,Wallet,S0207
+C016636,C2,message,Week 1,2026-07-02,WhatsApp,84.22,Handbag,S0524,Bucket Bag,S1104,Wallet,S0224
+C044749,C2,message,Week 1,2026-07-02,Email,81.84,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0327
+C008691,C2,message,Week 1,2026-07-02,WhatsApp,79.85,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C011135,C2,message,Week 1,2026-07-02,WhatsApp,79.85,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C023588,C2,message,Week 1,2026-07-02,WhatsApp,79.85,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C031806,C2,message,Week 1,2026-07-02,WhatsApp,79.85,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C035333,C2,message,Week 1,2026-07-02,WhatsApp,79.85,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C041195,C2,message,Week 1,2026-07-02,WhatsApp,79.85,Everyday Tote,S0305,Flap Sling,S0125,Wallet,S0215
+C047377,C2,message,Week 1,2026-07-02,WhatsApp,79.85,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C002940,C2,message,Week 1,2026-07-02,WhatsApp,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C010956,C2,message,Week 1,2026-07-02,WhatsApp,77.48,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C013611,C2,message,Week 1,2026-07-02,WhatsApp,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0918
+C017145,C2,message,Week 1,2026-07-02,WhatsApp,77.48,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C032445,C2,message,Week 1,2026-07-02,WhatsApp,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C043833,C2,message,Week 1,2026-07-02,WhatsApp,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C045177,C2,message,Week 1,2026-07-02,WhatsApp,77.48,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C046827,C2,message,Week 1,2026-07-02,WhatsApp,75.29,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C005492,C2,message,Week 1,2026-07-02,Email,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C030344,C2,message,Week 1,2026-07-02,WhatsApp,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C033893,C2,message,Week 1,2026-07-02,WhatsApp,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C040690,C2,message,Week 1,2026-07-02,WhatsApp,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C047153,C2,message,Week 1,2026-07-02,WhatsApp,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C004164,C2,message,Week 1,2026-07-02,Email,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C011547,C2,message,Week 1,2026-07-02,WhatsApp,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C023321,C2,message,Week 1,2026-07-02,WhatsApp,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C029886,C2,message,Week 1,2026-07-02,WhatsApp,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C033385,C2,message,Week 1,2026-07-02,WhatsApp,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C043568,C2,message,Week 1,2026-07-02,Email,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C045171,C2,message,Week 1,2026-07-02,WhatsApp,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C000679,C2,message,Week 1,2026-07-02,Email,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C003954,C2,message,Week 1,2026-07-02,WhatsApp,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C009470,C2,message,Week 1,2026-07-02,Email,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0222
+C015219,C2,message,Week 1,2026-07-02,WhatsApp,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C017586,C2,message,Week 1,2026-07-02,WhatsApp,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C020853,C2,message,Week 1,2026-07-02,WhatsApp,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C045905,C2,message,Week 1,2026-07-02,WhatsApp,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C003693,C2,message,Week 1,2026-07-02,WhatsApp,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C016311,C2,message,Week 1,2026-07-02,WhatsApp,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C023853,C2,message,Week 1,2026-07-02,WhatsApp,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C032205,C2,message,Week 1,2026-07-02,WhatsApp,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C035303,C2,message,Week 1,2026-07-02,WhatsApp,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C036242,C2,message,Week 1,2026-07-02,WhatsApp,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C043283,C2,message,Week 1,2026-07-02,WhatsApp,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C031327,C2,message,Week 1,2026-07-02,WhatsApp,68.35,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C035935,C2,message,Week 1,2026-07-02,WhatsApp,68.35,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C043019,C2,message,Week 1,2026-07-02,WhatsApp,66.96,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C028169,C2,message,Week 1,2026-07-02,WhatsApp,56.95,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C003288,C2,message,Week 1,2026-07-02,WhatsApp,50.11,Travel Duffel,S0721,Laptop Bag,S0801,Daypack,S1011
+C039071,C2,message,Week 1,2026-07-02,Email,49.85,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C009756,C2,message,Week 1,2026-07-02,WhatsApp,49.33,Travel Duffel,S0724,Laptop Bag,S0804,Daypack,S1004
+C006396,C2,message,Week 1,2026-07-02,WhatsApp,48.26,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C042479,C2,message,Week 1,2026-07-02,WhatsApp,48.26,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C024649,C2,message,Week 1,2026-07-02,WhatsApp,46.36,Travel Duffel,S0703,Laptop Bag,S0813,Daypack,S1003
+C021110,C2,message,Week 1,2026-07-02,WhatsApp,45.75,Travel Duffel,S0719,Laptop Bag,S0829,Daypack,S1019
+C041856,C2,message,Week 1,2026-07-02,WhatsApp,44.11,Travel Duffel,S0712,Laptop Bag,S0802,Daypack,S1022
+C009708,C2,message,Week 1,2026-07-02,WhatsApp,42.72,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C013131,C2,message,Week 1,2026-07-02,WhatsApp,42.72,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C035374,C2,message,Week 1,2026-07-02,WhatsApp,42.72,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C024775,C2,message,Week 1,2026-07-02,WhatsApp,42.69,Travel Duffel,S0712,Laptop Bag,S0802,Daypack,S1022
+C027537,C2,message,Week 1,2026-07-02,WhatsApp,42.05,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C038508,C2,message,Week 1,2026-07-02,WhatsApp,42.05,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C000426,C2,message,Week 1,2026-07-02,WhatsApp,41.35,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C021441,C2,message,Week 1,2026-07-02,WhatsApp,41.35,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C048030,C2,message,Week 1,2026-07-02,WhatsApp,41.26,Handbag,S0526,Bucket Bag,S1126,Wallet,S0216
+C002896,C2,message,Week 1,2026-07-02,WhatsApp,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C027133,C2,message,Week 1,2026-07-02,WhatsApp,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C031907,C2,message,Week 1,2026-07-02,WhatsApp,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C043754,C2,message,Week 1,2026-07-02,WhatsApp,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C026555,C2,message,Week 1,2026-07-02,Email,40.01,Travel Duffel,S0708,Laptop Bag,S0808,Daypack,S1018
+C014260,C2,message,Week 1,2026-07-02,WhatsApp,39.94,Office Bag,S0011,Handbag,S0511,Everyday Tote,S0301
+C011208,C2,message,Week 1,2026-07-02,WhatsApp,39.15,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C023480,C2,message,Week 1,2026-07-02,WhatsApp,39.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C026141,C2,message,Week 1,2026-07-02,WhatsApp,39.15,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C041991,C2,message,Week 1,2026-07-02,Email,39.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C047650,C2,message,Week 1,2026-07-02,WhatsApp,39.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C024346,C2,message,Week 1,2026-07-02,WhatsApp,38.72,Travel Duffel,S0708,Laptop Bag,S0808,Daypack,S1018
+C049416,C2,message,Week 1,2026-07-02,WhatsApp,38.72,Travel Duffel,S0708,Laptop Bag,S0808,Daypack,S1018
+C007648,C2,message,Week 1,2026-07-02,WhatsApp,38.18,Travel Duffel,S0727,Laptop Bag,S0807,Daypack,S1017
+C023965,C2,message,Week 1,2026-07-02,WhatsApp,38.08,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C000676,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C008370,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C015265,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C020489,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C021296,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C030807,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C031300,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C039943,C2,message,Week 1,2026-07-02,WhatsApp,37.89,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C029719,C2,message,Week 1,2026-07-02,WhatsApp,37.03,Everyday Tote,S0326,Flap Sling,S0106,Wallet,S0216
+C049870,C2,message,Week 1,2026-07-02,WhatsApp,36.95,Travel Duffel,S0727,Laptop Bag,S0807,Daypack,S1017
+C048930,C2,message,Week 1,2026-07-02,WhatsApp,36.88,Handbag,S0520,Flap Sling,S0100,Pouch,S0920
+C005670,C2,message,Week 1,2026-07-02,WhatsApp,36.85,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C025514,C2,message,Week 1,2026-07-02,WhatsApp,36.85,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C041476,C2,message,Week 1,2026-07-02,WhatsApp,36.85,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C010116,C2,message,Week 1,2026-07-02,WhatsApp,36.85,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C006551,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C007049,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C011260,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C013972,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C017050,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C018614,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C021302,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C022783,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C029320,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C031533,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C033136,C2,message,Week 1,2026-07-02,Email,36.75,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C036056,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C039059,C2,message,Week 1,2026-07-02,Email,36.75,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C042398,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C043617,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0229
+C045287,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C047201,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C048792,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C049448,C2,message,Week 1,2026-07-02,WhatsApp,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C010037,C2,message,Week 1,2026-07-02,WhatsApp,36.39,Everyday Tote,S0325,Flap Sling,S0105,Wallet,S0215
+C006634,C2,message,Week 1,2026-07-02,Email,36.21,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C018692,C2,message,Week 1,2026-07-02,WhatsApp,36.21,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C027043,C2,message,Week 1,2026-07-02,WhatsApp,36.21,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C028881,C2,message,Week 1,2026-07-02,WhatsApp,36.21,Handbag,S0527,Flap Sling,S0107,Pouch,S0917
+C036361,C2,message,Week 1,2026-07-02,Email,36.21,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C013059,C2,message,Week 1,2026-07-02,Email,35.84,Everyday Tote,S0326,Flap Sling,S0106,Wallet,S0216
+C018100,C2,message,Week 1,2026-07-02,WhatsApp,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C023343,C2,message,Week 1,2026-07-02,WhatsApp,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C043916,C2,message,Week 1,2026-07-02,Email,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0326
+C048435,C2,message,Week 1,2026-07-02,WhatsApp,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C000364,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C000671,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C004917,C2,message,Week 1,2026-07-02,Email,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C009277,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C009513,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C017098,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C019570,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C020962,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C021086,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C024355,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C030341,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Flap Sling,S0115,Pouch,S0915
+C030550,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C035103,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Flap Sling,S0105,Pouch,S0905
+C035428,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0225
+C041070,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C041619,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C042986,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C044070,C2,message,Week 1,2026-07-02,WhatsApp,35.57,Handbag,S0519,Flap Sling,S0109,Pouch,S0909
+C010400,C2,message,Week 1,2026-07-02,WhatsApp,35.55,Handbag,S0514,Flap Sling,S0124,Pouch,S0904
+C000714,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C001146,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C008683,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C018547,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C021578,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1107,Wallet,S0207
+C035953,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C038011,C2,message,Week 1,2026-07-02,Email,35.05,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C040637,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C042567,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C046652,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C048970,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C049934,C2,message,Week 1,2026-07-02,WhatsApp,35.05,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C003188,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C013844,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C014511,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C029564,C2,message,Week 1,2026-07-02,Email,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C033545,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C035449,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C040426,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C043403,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C047866,C2,message,Week 1,2026-07-02,WhatsApp,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C004488,C2,message,Week 1,2026-07-02,WhatsApp,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C012389,C2,message,Week 1,2026-07-02,WhatsApp,34.35,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C016186,C2,message,Week 1,2026-07-02,WhatsApp,34.35,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C019473,C2,message,Week 1,2026-07-02,WhatsApp,34.35,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C036099,C2,message,Week 1,2026-07-02,WhatsApp,34.35,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C045908,C2,message,Week 1,2026-07-02,WhatsApp,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C049961,C2,message,Week 1,2026-07-02,WhatsApp,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C012277,C2,message,Week 1,2026-07-02,WhatsApp,34.32,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0224
+C006731,C2,message,Week 1,2026-07-02,WhatsApp,34.19,Handbag,S0506,Bucket Bag,S1116,Wallet,S0226
+C001352,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C003109,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C008910,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C012185,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C025046,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C026233,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Flap Sling,S0121,Pouch,S0921
+C031316,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Flap Sling,S0111,Pouch,S0911
+C032406,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C042156,C2,message,Week 1,2026-07-02,Email,33.82,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C042342,C2,message,Week 1,2026-07-02,WhatsApp,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0221
+C010376,C2,message,Week 1,2026-07-02,WhatsApp,33.75,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C033889,C2,message,Week 1,2026-07-02,WhatsApp,33.75,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C039080,C2,message,Week 1,2026-07-02,WhatsApp,33.75,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C048728,C2,message,Week 1,2026-07-02,WhatsApp,33.75,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C043301,C2,message,Week 1,2026-07-02,WhatsApp,33.69,Office Bag,S0017,Handbag,S0527,Everyday Tote,S0307
+C006389,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C013596,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C018718,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C024194,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0904
+C027674,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C032164,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C034663,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C047707,C2,message,Week 1,2026-07-02,WhatsApp,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C048342,C2,message,Week 1,2026-07-02,Email,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C001857,C2,message,Week 1,2026-07-02,WhatsApp,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C004418,C2,message,Week 1,2026-07-02,WhatsApp,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C020565,C2,message,Week 1,2026-07-02,Email,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C026344,C2,message,Week 1,2026-07-02,WhatsApp,33.24,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C027726,C2,message,Week 1,2026-07-02,WhatsApp,33.24,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C037132,C2,message,Week 1,2026-07-02,Email,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C038143,C2,message,Week 1,2026-07-02,WhatsApp,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C038608,C2,message,Week 1,2026-07-02,WhatsApp,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C022178,C2,message,Week 1,2026-07-02,WhatsApp,33.21,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C000888,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0223
+C007380,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C010530,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C012579,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C022329,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C023043,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C031218,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C034163,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C037312,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C047885,C2,message,Week 1,2026-07-02,WhatsApp,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C041158,C2,message,Week 1,2026-07-02,WhatsApp,32.78,Office Bag,S0025,Handbag,S0515,Everyday Tote,S0305
+C003135,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C008173,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C012450,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0318,Flap Sling,S0128,Wallet,S0208
+C014787,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C016541,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C022451,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0100,Wallet,S0220
+C033292,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C033461,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C039268,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C041889,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C045132,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C046598,C2,message,Week 1,2026-07-02,WhatsApp,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C015373,C2,message,Week 1,2026-07-02,WhatsApp,32.66,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C027718,C2,message,Week 1,2026-07-02,WhatsApp,32.66,Laptop Bag,S0801,Flap Sling,S0121,Wallet,S0211
+C032357,C2,message,Week 1,2026-07-02,WhatsApp,32.66,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C032884,C2,message,Week 1,2026-07-02,WhatsApp,32.66,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C039541,C2,message,Week 1,2026-07-02,WhatsApp,32.66,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C048838,C2,message,Week 1,2026-07-02,WhatsApp,32.66,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C007851,C2,message,Week 1,2026-07-02,WhatsApp,32.6,Office Bag,S0017,Handbag,S0527,Everyday Tote,S0307
+C003200,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C006557,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C013267,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C018555,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C020034,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C023833,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C034203,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C038808,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Flap Sling,S0124,Pouch,S0904
+C042123,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C048716,C2,message,Week 1,2026-07-02,WhatsApp,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C016717,C2,message,Week 1,2026-07-02,WhatsApp,32.49,Everyday Tote,S0322,Flap Sling,S0102,Wallet,S0222
+C018988,C2,message,Week 1,2026-07-02,WhatsApp,32.49,Everyday Tote,S0322,Flap Sling,S0102,Wallet,S0212
+C034389,C2,message,Week 1,2026-07-02,Email,32.23,Everyday Tote,S0315,Flap Sling,S0105,Wallet,S0215
+C003306,C2,message,Week 1,2026-07-02,WhatsApp,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C012830,C2,message,Week 1,2026-07-02,Email,31.99,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C014039,C2,message,Week 1,2026-07-02,WhatsApp,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C022490,C2,message,Week 1,2026-07-02,WhatsApp,31.99,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C028834,C2,message,Week 1,2026-07-02,WhatsApp,31.99,Handbag,S0503,Bucket Bag,S1113,Wallet,S0203
+C030576,C2,message,Week 1,2026-07-02,WhatsApp,31.99,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C033677,C2,message,Week 1,2026-07-02,WhatsApp,31.99,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C049524,C2,message,Week 1,2026-07-02,Email,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C000320,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C006354,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C006540,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C011567,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C014072,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C014946,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C020665,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C028255,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C038144,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0200
+C041999,C2,message,Week 1,2026-07-02,WhatsApp,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C011965,C2,message,Week 1,2026-07-02,WhatsApp,31.35,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0227
+C019275,C2,message,Week 1,2026-07-02,WhatsApp,31.35,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C039122,C2,message,Week 1,2026-07-02,WhatsApp,31.35,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C018072,C2,message,Week 1,2026-07-02,WhatsApp,31.19,Everyday Tote,S0311,Flap Sling,S0111,Wallet,S0211
+C036212,C2,message,Week 1,2026-07-02,WhatsApp,31.16,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C006143,C2,message,Week 1,2026-07-02,Email,30.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C018067,C2,message,Week 1,2026-07-02,WhatsApp,30.79,Laptop Bag,S0825,Flap Sling,S0115,Wallet,S0215
+C049546,C2,message,Week 1,2026-07-02,WhatsApp,30.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C040826,C2,message,Week 1,2026-07-02,WhatsApp,30.63,Everyday Tote,S0319,Flap Sling,S0109,Wallet,S0219
+C034745,C2,message,Week 1,2026-07-02,WhatsApp,30.53,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C041954,C2,message,Week 1,2026-07-02,WhatsApp,30.53,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C006294,C2,message,Week 1,2026-07-02,WhatsApp,30.34,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C024597,C2,message,Week 1,2026-07-02,WhatsApp,30.34,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C033993,C2,message,Week 1,2026-07-02,WhatsApp,30.34,Laptop Bag,S0807,Flap Sling,S0107,Wallet,S0207
+C041228,C2,message,Week 1,2026-07-02,WhatsApp,30.15,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C010032,C2,message,Week 1,2026-07-02,WhatsApp,30.13,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C029902,C2,message,Week 1,2026-07-02,WhatsApp,30.13,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C030201,C2,message,Week 1,2026-07-02,WhatsApp,30.13,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C032649,C2,message,Week 1,2026-07-02,WhatsApp,29.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C033293,C2,message,Week 1,2026-07-02,WhatsApp,29.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C010217,C2,message,Week 1,2026-07-02,WhatsApp,29.55,Laptop Bag,S0813,Flap Sling,S0103,Wallet,S0203
+C036516,C2,message,Week 1,2026-07-02,WhatsApp,29.55,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C018349,C2,message,Week 1,2026-07-02,WhatsApp,29.15,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C023083,C2,message,Week 1,2026-07-02,Email,29.15,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C002403,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C008617,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C011874,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C012117,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C016601,C2,message,Week 1,2026-07-02,Email,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C019816,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C035069,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C037156,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C038479,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C042249,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C049621,C2,message,Week 1,2026-07-02,WhatsApp,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C003919,C2,message,Week 1,2026-07-02,WhatsApp,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C017986,C2,message,Week 1,2026-07-02,WhatsApp,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C022470,C2,message,Week 1,2026-07-02,WhatsApp,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C029559,C2,message,Week 1,2026-07-02,WhatsApp,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C045896,C2,message,Week 1,2026-07-02,WhatsApp,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C001067,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C005964,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C006498,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C008301,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C011483,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C011824,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0129,Wallet,S0219
+C014335,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C016174,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C019453,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C026768,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C028762,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C031041,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C031769,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C032196,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C034694,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C036482,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C040039,C2,message,Week 1,2026-07-02,Email,28.76,Everyday Tote,S0309,Flap Sling,S0129,Wallet,S0219
+C040565,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C042690,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C044512,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C045887,C2,message,Week 1,2026-07-02,WhatsApp,28.76,Everyday Tote,S0309,Flap Sling,S0105,Wallet,S0219
+C006138,C2,message,Week 1,2026-07-02,WhatsApp,28.32,Handbag,S0521,Bucket Bag,S1111,Wallet,S0211
+C012320,C2,message,Week 1,2026-07-03,WhatsApp,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C021429,C2,message,Week 1,2026-07-03,WhatsApp,28.32,Handbag,S0523,Flap Sling,S0123,Pouch,S0903
+C028041,C2,message,Week 1,2026-07-03,WhatsApp,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C028087,C2,message,Week 1,2026-07-03,WhatsApp,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C033355,C2,message,Week 1,2026-07-03,Email,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C045247,C2,message,Week 1,2026-07-03,WhatsApp,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C037833,C2,message,Week 1,2026-07-03,WhatsApp,28.32,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C001078,C2,message,Week 1,2026-07-03,Email,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C003283,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C006899,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C014248,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C017230,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C018933,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C020674,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0200
+C021945,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C032005,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C032909,C2,message,Week 1,2026-07-03,Email,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C041781,C2,message,Week 1,2026-07-03,Email,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C041795,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C044800,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C045961,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C046726,C2,message,Week 1,2026-07-03,WhatsApp,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C018980,C2,message,Week 1,2026-07-03,Email,28.02,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C033208,C2,message,Week 1,2026-07-03,WhatsApp,28.02,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C048021,C2,message,Week 1,2026-07-03,WhatsApp,28.02,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C004018,C2,message,Week 1,2026-07-03,WhatsApp,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C012821,C2,message,Week 1,2026-07-03,WhatsApp,28.01,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C016021,C2,message,Week 1,2026-07-03,Email,28.01,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C029283,C2,message,Week 1,2026-07-03,WhatsApp,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C039882,C2,message,Week 1,2026-07-03,WhatsApp,28.01,Handbag,S0522,Flap Sling,S0102,Pouch,S0922
+C043123,C2,message,Week 1,2026-07-03,WhatsApp,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0322
+C003009,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C006711,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C007421,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C008883,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C010494,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0104,Wallet,S0224
+C011779,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C013315,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C014446,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C014644,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C014944,C2,message,Week 1,2026-07-03,Email,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C021232,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C026781,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0229
+C028447,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C037852,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C038915,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C042259,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C044146,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C047521,C2,message,Week 1,2026-07-03,WhatsApp,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C026244,C2,message,Week 1,2026-07-03,WhatsApp,27.76,Office Bag,S0000,Handbag,S0500,Everyday Tote,S0310
+C001400,C2,message,Week 1,2026-07-03,Email,27.75,Everyday Tote,S0302,Flap Sling,S0102,Wallet,S0212
+C032576,C2,message,Week 1,2026-07-03,WhatsApp,27.56,Everyday Tote,S0314,Flap Sling,S0124,Wallet,S0224
+C038807,C2,message,Week 1,2026-07-03,WhatsApp,27.56,Everyday Tote,S0314,Flap Sling,S0124,Wallet,S0224
+C006411,C2,message,Week 1,2026-07-03,Email,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C011527,C2,message,Week 1,2026-07-03,WhatsApp,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C032013,C2,message,Week 1,2026-07-03,WhatsApp,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C037055,C2,message,Week 1,2026-07-03,WhatsApp,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C004501,C2,message,Week 1,2026-07-03,WhatsApp,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C014783,C2,message,Week 1,2026-07-03,WhatsApp,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C037658,C2,message,Week 1,2026-07-03,WhatsApp,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C042852,C2,message,Week 1,2026-07-03,WhatsApp,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C048755,C2,message,Week 1,2026-07-03,WhatsApp,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C002121,C2,message,Week 1,2026-07-03,WhatsApp,27.25,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0203
+C011724,C2,message,Week 1,2026-07-03,WhatsApp,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C013047,C2,message,Week 1,2026-07-03,WhatsApp,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C021005,C2,message,Week 1,2026-07-03,WhatsApp,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C025138,C2,message,Week 1,2026-07-03,WhatsApp,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C036214,C2,message,Week 1,2026-07-03,WhatsApp,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C045803,C2,message,Week 1,2026-07-03,WhatsApp,27.25,Everyday Tote,S0303,Flap Sling,S0103,Wallet,S0203
+C010834,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C010976,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C013833,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C018660,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C023455,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C024343,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C027905,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C030629,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C034760,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C041109,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C042285,C2,message,Week 1,2026-07-03,WhatsApp,27.16,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C008751,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C012422,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C015419,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C021263,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C023364,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C027802,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C030686,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C037188,C2,message,Week 1,2026-07-03,WhatsApp,27.1,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C029038,C2,message,Week 1,2026-07-03,WhatsApp,27.04,Handbag,S0505,Flap Sling,S0105,Pouch,S0905
+C004486,C2,message,Week 1,2026-07-03,Email,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C006107,C2,message,Week 1,2026-07-03,WhatsApp,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C013842,C2,message,Week 1,2026-07-03,WhatsApp,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C039836,C2,message,Week 1,2026-07-03,WhatsApp,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C046469,C2,message,Week 1,2026-07-03,WhatsApp,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C047494,C2,message,Week 1,2026-07-03,Email,26.49,Office Bag,S0019,Handbag,S0519,Everyday Tote,S0309
+C002979,C2,message,Week 1,2026-07-03,WhatsApp,26.49,Handbag,S0509,Bucket Bag,S1109,Wallet,S0219
+C015106,C2,message,Week 1,2026-07-03,WhatsApp,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C026435,C2,message,Week 1,2026-07-03,WhatsApp,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C028095,C2,message,Week 1,2026-07-03,WhatsApp,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C048161,C2,message,Week 1,2026-07-03,WhatsApp,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C000157,C2,message,Week 1,2026-07-03,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C006886,C2,message,Week 1,2026-07-03,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C012465,C2,message,Week 1,2026-07-03,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0103,Wallet,S0203
+C016110,C2,message,Week 1,2026-07-03,Email,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C020897,C2,message,Week 1,2026-07-03,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C021105,C2,message,Week 1,2026-07-03,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C036772,C2,message,Week 1,2026-07-03,Email,26.36,Everyday Tote,S0303,Flap Sling,S0103,Wallet,S0203
+C045847,C2,message,Week 1,2026-07-03,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C048157,C2,message,Week 1,2026-07-03,WhatsApp,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C002601,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C004507,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C009273,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0222
+C011256,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C012414,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C024459,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C027752,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C033157,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C034727,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C036595,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C041413,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C046237,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C048968,C2,message,Week 1,2026-07-03,WhatsApp,26.27,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C030475,C2,message,Week 1,2026-07-03,WhatsApp,25.99,Flap Sling,S0105,Everyday Tote,S0307,Wallet,S0207
+C035826,C2,message,Week 1,2026-07-03,WhatsApp,25.99,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C002616,C2,message,Week 1,2026-07-03,WhatsApp,25.69,Handbag,S0517,Bucket Bag,S1127,Wallet,S0207
+C026202,C2,message,Week 1,2026-07-03,WhatsApp,25.36,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C037777,C2,message,Week 1,2026-07-03,WhatsApp,25.36,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C001223,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C002857,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C004772,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C008572,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0305,Flap Sling,S0125,Wallet,S0215
+C008720,C2,message,Week 1,2026-07-03,Email,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C013116,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C014133,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C016563,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C019917,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0305,Flap Sling,S0115,Wallet,S0215
+C023036,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C028380,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C030082,C2,message,Week 1,2026-07-03,Email,24.73,Everyday Tote,S0305,Flap Sling,S0115,Wallet,S0215
+C032580,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C034308,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C041812,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C042647,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C044020,C2,message,Week 1,2026-07-03,WhatsApp,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C016446,C2,message,Week 1,2026-07-03,WhatsApp,24.53,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C020301,C2,message,Week 1,2026-07-03,WhatsApp,24.53,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C009240,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C014289,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C016744,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C020022,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Flap Sling,S0118,Pouch,S0916
+C025654,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C032583,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C037899,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C045731,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0218
+C049863,C2,message,Week 1,2026-07-03,WhatsApp,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C002581,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C006858,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C010201,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C012021,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C012999,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C015131,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C018608,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C020204,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C027304,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C028901,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0206
+C032221,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C036812,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C037585,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C039422,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C039726,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C041304,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C044547,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C048698,C2,message,Week 1,2026-07-03,WhatsApp,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C006647,C2,message,Week 1,2026-07-03,WhatsApp,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C014102,C2,message,Week 1,2026-07-03,WhatsApp,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C023421,C2,message,Week 1,2026-07-03,WhatsApp,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C043774,C2,message,Week 1,2026-07-03,WhatsApp,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0201
+C043803,C2,message,Week 1,2026-07-03,WhatsApp,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C002652,C2,message,Week 1,2026-07-03,WhatsApp,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C008091,C2,message,Week 1,2026-07-03,WhatsApp,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C013876,C2,message,Week 1,2026-07-03,WhatsApp,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C019749,C2,message,Week 1,2026-07-03,WhatsApp,23.21,Everyday Tote,S0301,Flap Sling,S0121,Wallet,S0211
+C037448,C2,message,Week 1,2026-07-03,WhatsApp,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C042964,C2,message,Week 1,2026-07-03,WhatsApp,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C044912,C2,message,Week 1,2026-07-03,Email,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C004174,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C005222,C2,message,Week 1,2026-07-03,Email,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C010974,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C019414,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0218
+C021969,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C025710,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C028742,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C035811,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C044054,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C044475,C2,message,Week 1,2026-07-03,WhatsApp,23.19,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C018684,C2,message,Week 1,2026-07-03,WhatsApp,22.77,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C036046,C2,message,Week 1,2026-07-03,WhatsApp,22.77,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C011382,C2,message,Week 1,2026-07-03,WhatsApp,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C011408,C2,message,Week 1,2026-07-03,Email,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C021422,C2,message,Week 1,2026-07-03,WhatsApp,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C027994,C2,message,Week 1,2026-07-03,WhatsApp,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C030782,C2,message,Week 1,2026-07-03,WhatsApp,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C032385,C2,message,Week 1,2026-07-03,Email,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C034127,C2,message,Week 1,2026-07-03,WhatsApp,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C036453,C2,message,Week 1,2026-07-03,WhatsApp,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C040673,C2,message,Week 1,2026-07-03,WhatsApp,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C042417,C2,message,Week 1,2026-07-03,Email,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C006637,C2,message,Week 1,2026-07-03,Email,22.51,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C031819,C2,message,Week 1,2026-07-03,WhatsApp,22.51,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C035608,C2,message,Week 1,2026-07-03,WhatsApp,22.51,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C048942,C2,message,Week 1,2026-07-03,WhatsApp,22.51,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C015279,C2,message,Week 1,2026-07-03,Email,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C031742,C2,message,Week 1,2026-07-03,WhatsApp,22.45,Everyday Tote,S0301,Flap Sling,S0121,Wallet,S0211
+C034063,C2,message,Week 1,2026-07-03,WhatsApp,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C040403,C2,message,Week 1,2026-07-03,WhatsApp,22.45,Everyday Tote,S0301,Flap Sling,S0121,Wallet,S0211
+C042510,C2,message,Week 1,2026-07-03,WhatsApp,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C001604,C2,message,Week 1,2026-07-03,WhatsApp,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C002487,C2,message,Week 1,2026-07-03,WhatsApp,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C011557,C2,message,Week 1,2026-07-03,WhatsApp,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C042210,C2,message,Week 1,2026-07-03,WhatsApp,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C000543,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C005186,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C013748,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C022738,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C032789,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C041054,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0122,Wallet,S0212
+C041107,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C046364,C2,message,Week 1,2026-07-03,WhatsApp,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C001855,C2,message,Week 1,2026-07-03,WhatsApp,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C007220,C2,message,Week 1,2026-07-03,Email,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C010099,C2,message,Week 1,2026-07-03,WhatsApp,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C029368,C2,message,Week 1,2026-07-03,WhatsApp,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C048625,C2,message,Week 1,2026-07-03,WhatsApp,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C002021,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0227
+C008189,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C012680,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0107,Wallet,S0227
+C014744,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C021362,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0107,Wallet,S0207
+C024053,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C026796,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C027703,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C040538,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C048851,C2,message,Week 1,2026-07-03,WhatsApp,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C004169,C2,message,Week 1,2026-07-03,WhatsApp,21.54,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C016108,C2,message,Week 1,2026-07-03,WhatsApp,21.54,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C032244,C2,message,Week 1,2026-07-03,WhatsApp,21.54,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C016210,C2,message,Week 1,2026-07-03,WhatsApp,21.44,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C033817,C2,message,Week 1,2026-07-03,WhatsApp,21.44,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C040252,C2,message,Week 1,2026-07-03,WhatsApp,21.44,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0218
+C047374,C2,message,Week 1,2026-07-03,Email,21.44,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C001025,C2,message,Week 1,2026-07-03,WhatsApp,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C005922,C2,message,Week 1,2026-07-03,WhatsApp,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0222
+C008983,C2,message,Week 1,2026-07-03,Email,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C011363,C2,message,Week 1,2026-07-03,WhatsApp,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C013196,C2,message,Week 1,2026-07-03,WhatsApp,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C021953,C2,message,Week 1,2026-07-03,WhatsApp,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C029103,C2,message,Week 1,2026-07-03,WhatsApp,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C034053,C2,message,Week 1,2026-07-03,Email,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C039588,C2,message,Week 1,2026-07-03,WhatsApp,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C001934,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C006569,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C008814,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C014327,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C017065,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C021341,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C024131,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C027596,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C034244,C2,message,Week 1,2026-07-03,WhatsApp,21.19,Everyday Tote,S0308,Flap Sling,S0118,Wallet,S0218
+C001970,C2,message,Week 1,2026-07-03,WhatsApp,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C002259,C2,message,Week 1,2026-07-03,WhatsApp,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C008799,C2,message,Week 1,2026-07-03,Email,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C021819,C2,message,Week 1,2026-07-03,WhatsApp,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C044423,C2,message,Week 1,2026-07-03,WhatsApp,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C021603,C2,message,Week 1,2026-07-03,WhatsApp,20.83,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C024511,C2,message,Week 1,2026-07-03,WhatsApp,20.83,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C046354,C2,message,Week 1,2026-07-03,WhatsApp,20.83,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C012314,C2,message,Week 1,2026-07-03,WhatsApp,20.69,Everyday Tote,S0300,Flap Sling,S0120,Wallet,S0220
+C015334,C2,message,Week 1,2026-07-03,WhatsApp,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C017419,C2,message,Week 1,2026-07-03,WhatsApp,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C027597,C2,message,Week 1,2026-07-03,Email,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C034266,C2,message,Week 1,2026-07-03,WhatsApp,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C003534,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C008222,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C011105,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C012750,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C018336,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C023573,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C027825,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C037956,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C039293,C2,message,Week 1,2026-07-04,Email,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C043950,C2,message,Week 1,2026-07-04,WhatsApp,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C045459,C2,message,Week 1,2026-07-04,WhatsApp,20.37,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C041786,C2,message,Week 1,2026-07-04,WhatsApp,20.01,Everyday Tote,S0300,Flap Sling,S0120,Wallet,S0220
+C006723,C2,message,Week 1,2026-07-04,WhatsApp,19.94,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C014777,C2,message,Week 1,2026-07-04,WhatsApp,19.94,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C015840,C2,message,Week 1,2026-07-04,WhatsApp,19.94,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C046142,C2,message,Week 1,2026-07-04,WhatsApp,19.94,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C001513,C2,message,Week 1,2026-07-04,WhatsApp,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C003419,C2,message,Week 1,2026-07-04,Email,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C003799,C2,message,Week 1,2026-07-04,WhatsApp,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C018632,C2,message,Week 1,2026-07-04,Email,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C031643,C2,message,Week 1,2026-07-04,WhatsApp,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C048770,C2,message,Week 1,2026-07-04,WhatsApp,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C020799,C2,message,Week 1,2026-07-04,WhatsApp,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C020820,C2,message,Week 1,2026-07-04,WhatsApp,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C035408,C2,message,Week 1,2026-07-04,WhatsApp,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C038791,C2,message,Week 1,2026-07-04,WhatsApp,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C038879,C2,message,Week 1,2026-07-04,Email,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C049825,C2,held back,Week 1,,,267.45,Travel Duffel,S0721,Laptop Bag,S0801,Daypack,S1011
+C024314,C2,held back,Week 1,,,265.48,Luggage,S1220,Everyday Tote,S0310,Flap Sling,S0120
+C015615,C2,held back,Week 1,,,228.65,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C014029,C2,held back,Week 1,,,225.17,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C032326,C2,held back,Week 1,,,221.02,Handbag,S0526,Flap Sling,S0106,Pouch,S0916
+C011308,C2,held back,Week 1,,,209.91,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C017200,C2,held back,Week 1,,,209.91,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C036512,C2,held back,Week 1,,,209.91,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C045446,C2,held back,Week 1,,,209.91,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C014148,C2,held back,Week 1,,,204.29,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C013357,C2,held back,Week 1,,,198.81,Everyday Tote,S0326,Flap Sling,S0106,Wallet,S0216
+C009452,C2,held back,Week 1,,,197.82,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C005948,C2,held back,Week 1,,,197.32,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C013387,C2,held back,Week 1,,,197.32,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C024991,C2,held back,Week 1,,,197.32,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C025062,C2,held back,Week 1,,,197.32,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C037618,C2,held back,Week 1,,,197.32,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C041065,C2,held back,Week 1,,,197.32,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C019561,C2,held back,Week 1,,,197.18,Travel Duffel,S0716,Laptop Bag,S0816,Daypack,S1026
+C017930,C2,held back,Week 1,,,194.51,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C023934,C2,held back,Week 1,,,194.51,Handbag,S0527,Flap Sling,S0107,Pouch,S0917
+C024553,C2,held back,Week 1,,,194.51,Handbag,S0527,Flap Sling,S0107,Pouch,S0917
+C031628,C2,held back,Week 1,,,194.51,Handbag,S0527,Flap Sling,S0107,Pouch,S0917
+C040296,C2,held back,Week 1,,,194.51,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C019388,C2,held back,Week 1,,,191.39,Travel Duffel,S0720,Laptop Bag,S0800,Daypack,S1000
+C011722,C2,held back,Week 1,,,187.88,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C042537,C2,held back,Week 1,,,187.88,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C001386,C2,held back,Week 1,,,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C017506,C2,held back,Week 1,,,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C036381,C2,held back,Week 1,,,184.73,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C046400,C2,held back,Week 1,,,184.73,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C009490,C2,held back,Week 1,,,184.57,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C014061,C2,held back,Week 1,,,184.57,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C019467,C2,held back,Week 1,,,181.58,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C044275,C2,held back,Week 1,,,181.58,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C012313,C2,held back,Week 1,,,180.91,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C016142,C2,held back,Week 1,,,180.91,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C034066,C2,held back,Week 1,,,180.91,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C044265,C2,held back,Week 1,,,180.91,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C024846,C2,held back,Week 1,,,179.25,Everyday Tote,S0315,Flap Sling,S0105,Wallet,S0215
+C008126,C2,held back,Week 1,,,178.43,Handbag,S0513,Everyday Tote,S0312,Flap Sling,S0102
+C022788,C2,held back,Week 1,,,177.93,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C031950,C2,held back,Week 1,,,177.93,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C043441,C2,held back,Week 1,,,177.93,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C003533,C2,held back,Week 1,,,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0200
+C014549,C2,held back,Week 1,,,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C031253,C2,held back,Week 1,,,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C034811,C2,held back,Week 1,,,176.43,Everyday Tote,S0318,Flap Sling,S0128,Wallet,S0208
+C039417,C2,held back,Week 1,,,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C049431,C2,held back,Week 1,,,176.43,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C020133,C2,held back,Week 1,,,174.95,Everyday Tote,S0322,Office Bag,S0007,Handbag,S0527
+C021524,C2,held back,Week 1,,,167.98,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C022143,C2,held back,Week 1,,,164.68,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C001126,C2,held back,Week 1,,,162.53,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C046113,C2,held back,Week 1,,,162.53,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C007042,C2,held back,Week 1,,,162.25,Travel Duffel,S0724,Laptop Bag,S0804,Daypack,S1004
+C000201,C2,held back,Week 1,,,158.05,Handbag,S0521,Bucket Bag,S1111,Wallet,S0211
+C019650,C2,held back,Week 1,,,158.05,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C044424,C2,held back,Week 1,,,158.05,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C013919,C2,held back,Week 1,,,157.05,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C015231,C2,held back,Week 1,,,157.05,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C015770,C2,held back,Week 1,,,157.05,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C030334,C2,held back,Week 1,,,157.05,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C003517,C2,held back,Week 1,,,156.39,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C036405,C2,held back,Week 1,,,156.39,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0307
+C003894,C2,held back,Week 1,,,155.38,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C011637,C2,held back,Week 1,,,155.38,Everyday Tote,S0309,Handbag,S0500,Bucket Bag,S1100
+C012899,C2,held back,Week 1,,,155.38,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C021518,C2,held back,Week 1,,,155.38,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C037867,C2,held back,Week 1,,,155.38,Everyday Tote,S0309,Handbag,S0503,Flap Sling,S0113
+C041644,C2,held back,Week 1,,,155.38,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C049077,C2,held back,Week 1,,,155.38,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C010255,C2,held back,Week 1,,,153.06,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C023533,C2,held back,Week 1,,,151.43,Office Bag,S0015,Handbag,S0525,Everyday Tote,S0305
+C033861,C2,held back,Week 1,,,151.43,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C039951,C2,held back,Week 1,,,151.43,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C046809,C2,held back,Week 1,,,148.11,Office Bag,S0019,Handbag,S0519,Everyday Tote,S0309
+C005576,C2,held back,Week 1,,,148.09,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C007817,C2,held back,Week 1,,,147.43,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C021683,C2,held back,Week 1,,,147.43,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C024156,C2,held back,Week 1,,,147.43,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C012800,C2,held back,Week 1,,,146.95,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C015917,C2,held back,Week 1,,,146.95,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C033015,C2,held back,Week 1,,,146.95,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C042823,C2,held back,Week 1,,,146.95,Handbag,S0516,Everyday Tote,S0305,Flap Sling,S0105
+C049830,C2,held back,Week 1,,,146.95,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C022534,C2,held back,Week 1,,,145.42,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C019305,C2,held back,Week 1,,,136.36,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C014202,C2,held back,Week 1,,,134.28,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C018919,C2,held back,Week 1,,,134.28,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C023650,C2,held back,Week 1,,,134.28,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C029678,C2,held back,Week 1,,,134.28,Office Bag,S0024,Handbag,S0512,Everyday Tote,S0304
+C004223,C2,held back,Week 1,,,134.18,Everyday Tote,S0305,Flap Sling,S0115,Wallet,S0215
+C012400,C2,held back,Week 1,,,134.18,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C020727,C2,held back,Week 1,,,134.18,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C043467,C2,held back,Week 1,,,134.18,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C048787,C2,held back,Week 1,,,134.18,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C021268,C2,held back,Week 1,,,130.21,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C027416,C2,held back,Week 1,,,127.85,Travel Duffel,S0708,Laptop Bag,S0808,Daypack,S1018
+C029119,C2,held back,Week 1,,,126.54,Flap Sling,S0111,Everyday Tote,S0303,Wallet,S0203
+C041540,C2,held back,Week 1,,,126.54,Flap Sling,S0110,Laptop Bag,S0829,Wallet,S0219
+C014079,C2,held back,Week 1,,,126.22,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C037734,C2,held back,Week 1,,,126.22,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C037986,C2,held back,Week 1,,,126.22,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C035978,C2,held back,Week 1,,,125.95,Office Bag,S0023,Handbag,S0503,Everyday Tote,S0303
+C018334,C2,held back,Week 1,,,125.15,Office Bag,S0009,Handbag,S0509,Everyday Tote,S0309
+C025437,C2,held back,Week 1,,,125.15,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C038871,C2,held back,Week 1,,,125.15,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C044550,C2,held back,Week 1,,,125.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C017773,C2,held back,Week 1,,,123.89,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C041495,C2,held back,Week 1,,,123.89,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C001442,C2,held back,Week 1,,,123.57,Everyday Tote,S0307,Flap Sling,S0107,Wallet,S0207
+C016119,C2,held back,Week 1,,,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C021255,C2,held back,Week 1,,,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C024138,C2,held back,Week 1,,,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C035899,C2,held back,Week 1,,,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C042401,C2,held back,Week 1,,,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C047087,C2,held back,Week 1,,,123.57,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C025286,C2,held back,Week 1,,,123.24,Flap Sling,S0122,Laptop Bag,S0816,Wallet,S0216
+C013781,C2,held back,Week 1,,,121.89,Handbag,S0520,Bucket Bag,S1100,Wallet,S0220
+C011119,C2,held back,Week 1,,,121.79,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C042130,C2,held back,Week 1,,,121.79,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C002789,C2,held back,Week 1,,,120.1,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C013509,C2,held back,Week 1,,,120.1,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C017988,C2,held back,Week 1,,,120.1,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C030612,C2,held back,Week 1,,,119.58,Flap Sling,S0104,Everyday Tote,S0301,Wallet,S0211
+C008137,C2,held back,Week 1,,,117.62,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C011072,C2,held back,Week 1,,,117.62,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C013630,C2,held back,Week 1,,,117.62,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C015808,C2,held back,Week 1,,,117.62,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C015841,C2,held back,Week 1,,,117.62,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C021403,C2,held back,Week 1,,,117.62,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C030039,C2,held back,Week 1,,,117.62,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C032254,C2,held back,Week 1,,,117.62,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C035457,C2,held back,Week 1,,,117.62,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C039418,C2,held back,Week 1,,,117.62,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C040722,C2,held back,Week 1,,,117.62,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C049310,C2,held back,Week 1,,,117.62,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C005736,C2,held back,Week 1,,,115.94,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C009504,C2,held back,Week 1,,,115.94,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C019922,C2,held back,Week 1,,,115.94,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C022809,C2,held back,Week 1,,,115.94,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C041510,C2,held back,Week 1,,,115.94,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C049314,C2,held back,Week 1,,,115.94,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C002177,C2,held back,Week 1,,,115.62,Everyday Tote,S0308,Flap Sling,S0118,Wallet,S0218
+C011506,C2,held back,Week 1,,,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0218
+C021213,C2,held back,Week 1,,,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C026557,C2,held back,Week 1,,,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C030314,C2,held back,Week 1,,,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C036635,C2,held back,Week 1,,,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C049459,C2,held back,Week 1,,,115.62,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C025691,C2,held back,Week 1,,,114.95,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C030137,C2,held back,Week 1,,,112.97,Everyday Tote,S0300,Flap Sling,S0120,Wallet,S0220
+C007155,C2,held back,Week 1,,,112.63,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C004391,C2,held back,Week 1,,,111.97,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C014489,C2,held back,Week 1,,,111.97,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C016260,C2,held back,Week 1,,,111.97,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C027664,C2,held back,Week 1,,,111.97,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C031333,C2,held back,Week 1,,,111.97,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C046312,C2,held back,Week 1,,,111.97,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C000895,C2,held back,Week 1,,,110.09,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C029736,C2,held back,Week 1,,,110.09,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C031415,C2,held back,Week 1,,,110.09,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C046220,C2,held back,Week 1,,,110.09,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C035451,C2,held back,Week 1,,,109.99,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C040890,C2,held back,Week 1,,,108.21,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0218
+C043680,C2,held back,Week 1,,,108.21,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C008372,C2,held back,Week 1,,,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C016514,C2,held back,Week 1,,,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C025686,C2,held back,Week 1,,,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C026798,C2,held back,Week 1,,,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C036311,C2,held back,Week 1,,,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C049071,C2,held back,Week 1,,,107.81,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C009884,C2,held back,Week 1,,,106.02,Handbag,S0503,Bucket Bag,S1103,Wallet,S0223
+C013946,C2,held back,Week 1,,,106.02,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C024087,C2,held back,Week 1,,,106.02,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C029329,C2,held back,Week 1,,,106.02,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C030472,C2,held back,Week 1,,,106.02,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C043151,C2,held back,Week 1,,,106.02,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C047880,C2,held back,Week 1,,,106.02,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C009024,C2,held back,Week 1,,,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C010460,C2,held back,Week 1,,,105.13,Everyday Tote,S0310,Flap Sling,S0100,Wallet,S0220
+C012424,C2,held back,Week 1,,,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C021736,C2,held back,Week 1,,,105.13,Everyday Tote,S0318,Flap Sling,S0128,Wallet,S0208
+C039594,C2,held back,Week 1,,,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C046839,C2,held back,Week 1,,,105.13,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C046718,C2,held back,Week 1,,,100.67,Laptop Bag,S0807,Flap Sling,S0107,Wallet,S0227
+C048428,C2,held back,Week 1,,,99.29,Backpack,S0410,Travel Duffel,S0720,Laptop Bag,S0800
+C043679,C2,held back,Week 1,,,98.89,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C028693,C2,held back,Week 1,,,98.39,Everyday Tote,S0319,Flap Sling,S0109,Wallet,S0219
+C004454,C2,held back,Week 1,,,96.81,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C005572,C2,held back,Week 1,,,96.81,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C008426,C2,held back,Week 1,,,96.81,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C022015,C2,held back,Week 1,,,95.89,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C026685,C2,held back,Week 1,,,95.89,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C002292,C2,held back,Week 1,,,93.53,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C027796,C2,held back,Week 1,,,93.53,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C032132,C2,held back,Week 1,,,93.53,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C042487,C2,held back,Week 1,,,93.53,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C043835,C2,held back,Week 1,,,93.53,Handbag,S0500,Flap Sling,S0120,Pouch,S0900
+C009775,C2,held back,Week 1,,,93.14,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C018359,C2,held back,Week 1,,,93.14,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C003051,C2,held back,Week 1,,,92.54,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C015925,C2,held back,Week 1,,,92.54,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C017653,C2,held back,Week 1,,,92.54,Everyday Tote,S0304,Flap Sling,S0114,Wallet,S0224
+C028586,C2,held back,Week 1,,,92.54,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C030609,C2,held back,Week 1,,,92.54,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C039866,C2,held back,Week 1,,,92.54,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C040878,C2,held back,Week 1,,,92.54,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C048791,C2,held back,Week 1,,,92.54,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C027604,C2,held back,Week 1,,,91.93,Flap Sling,S0112,Office Bag,S0028,Handbag,S0508
+C049412,C2,held back,Week 1,,,91.65,Everyday Tote,S0314,Handbag,S0503,Flap Sling,S0113
+C004221,C2,held back,Week 1,,,91.15,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C009599,C2,held back,Week 1,,,91.15,Flap Sling,S0120,Handbag,S0511,Bucket Bag,S1111
+C004103,C2,held back,Week 1,,,90.17,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C009562,C2,held back,Week 1,,,90.17,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C023713,C2,held back,Week 1,,,90.17,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C035306,C2,held back,Week 1,,,90.17,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C026606,C2,held back,Week 1,,,88.4,Wallet,S0212,Handbag,S0512,Bucket Bag,S1122
+C042215,C2,held back,Week 1,,,88.19,Office Bag,S0019,Laptop Bag,S0801,Flap Sling,S0111
+C020548,C2,held back,Week 1,,,88.18,Handbag,S0509,Bucket Bag,S1109,Wallet,S0219
+C034675,C2,held back,Week 1,,,88.17,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C037624,C2,held back,Week 1,,,88.17,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C000892,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C005744,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C009250,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0203
+C024689,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C025259,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0203
+C033631,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Laptop Bag,S0808,Flap Sling,S0128
+C035171,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C048443,C2,held back,Week 1,,,87.78,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C022342,C2,held back,Week 1,,,87.49,Laptop Bag,S0802,Flap Sling,S0122,Wallet,S0212
+C026996,C2,held back,Week 1,,,87.49,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C044126,C2,held back,Week 1,,,87.49,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C006760,C2,held back,Week 1,,,86.58,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C010556,C2,held back,Week 1,,,86.58,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C033909,C2,held back,Week 1,,,86.58,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C039623,C2,held back,Week 1,,,86.58,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C044483,C2,held back,Week 1,,,85.61,Handbag,S0517,Flap Sling,S0117,Pouch,S0917
+C000030,C2,held back,Week 1,,,84.61,Bucket Bag,S1124,Everyday Tote,S0307,Flap Sling,S0117
+C034835,C2,held back,Week 1,,,81.84,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C040383,C2,held back,Week 1,,,81.84,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C033735,C2,held back,Week 1,,,81.11,Wallet,S0209,Everyday Tote,S0301,Flap Sling,S0111
+C030318,C2,held back,Week 1,,,79.85,Everyday Tote,S0316,Handbag,S0503,Bucket Bag,S1103
+C001052,C2,held back,Week 1,,,79.85,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C019061,C2,held back,Week 1,,,79.85,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C019355,C2,held back,Week 1,,,79.85,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C031622,C2,held back,Week 1,,,79.85,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C035516,C2,held back,Week 1,,,79.85,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0225
+C037492,C2,held back,Week 1,,,79.85,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C047022,C2,held back,Week 1,,,79.85,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C000186,C2,held back,Week 1,,,79.45,Flap Sling,S0114,Everyday Tote,S0303,Wallet,S0203
+C024324,C2,held back,Week 1,,,78.85,Flap Sling,S0101,Handbag,S0516,Bucket Bag,S1116
+C016865,C2,held back,Week 1,,,77.56,Flap Sling,S0108,Handbag,S0500,Bucket Bag,S1100
+C002088,C2,held back,Week 1,,,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C010912,C2,held back,Week 1,,,77.48,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C010992,C2,held back,Week 1,,,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C014682,C2,held back,Week 1,,,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C039186,C2,held back,Week 1,,,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C039468,C2,held back,Week 1,,,77.48,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C048403,C2,held back,Week 1,,,77.48,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C003908,C2,held back,Week 1,,,75.29,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C002351,C2,held back,Week 1,,,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0201
+C006867,C2,held back,Week 1,,,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C007833,C2,held back,Week 1,,,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C031536,C2,held back,Week 1,,,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C038226,C2,held back,Week 1,,,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C047076,C2,held back,Week 1,,,75.09,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C001606,C2,held back,Week 1,,,73.7,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C033943,C2,held back,Week 1,,,73.7,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C015705,C2,held back,Week 1,,,73.51,Everyday Tote,S0307,Flap Sling,S0105,Wallet,S0207
+C025517,C2,held back,Week 1,,,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C025895,C2,held back,Week 1,,,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C038019,C2,held back,Week 1,,,73.51,Everyday Tote,S0307,Flap Sling,S0124,Wallet,S0224
+C041076,C2,held back,Week 1,,,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C048432,C2,held back,Week 1,,,73.51,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C000659,C2,held back,Week 1,,,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C001143,C2,held back,Week 1,,,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C008688,C2,held back,Week 1,,,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C012241,C2,held back,Week 1,,,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C017687,C2,held back,Week 1,,,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C017731,C2,held back,Week 1,,,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C035706,C2,held back,Week 1,,,71.43,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C001087,C2,held back,Week 1,,,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C013649,C2,held back,Week 1,,,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0218
+C018218,C2,held back,Week 1,,,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C025719,C2,held back,Week 1,,,68.75,Everyday Tote,S0308,Flap Sling,S0108,Wallet,S0208
+C033588,C2,held back,Week 1,,,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0218
+C036572,C2,held back,Week 1,,,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C045014,C2,held back,Week 1,,,68.75,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C000961,C2,held back,Week 1,,,68.35,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C000140,C2,held back,Week 1,,,67.25,Flap Sling,S0107,Everyday Tote,S0307,Wallet,S0207
+C001634,C2,held back,Week 1,,,67.17,Everyday Tote,S0300,Flap Sling,S0129,Wallet,S0219
+C028473,C2,held back,Week 1,,,65.03,Pouch,S0916,Handbag,S0519,Flap Sling,S0109
+C006900,C2,held back,Week 1,,,56.95,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C011726,C2,held back,Week 1,,,56.95,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C035508,C2,held back,Week 1,,,56.95,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C022659,C2,held back,Week 1,,,50.96,Travel Duffel,S0724,Laptop Bag,S0804,Daypack,S1004
+C028185,C2,held back,Week 1,,,49.85,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C035523,C2,held back,Week 1,,,49.85,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C021540,C2,held back,Week 1,,,49.33,Travel Duffel,S0724,Laptop Bag,S0804,Daypack,S1004
+C036691,C2,held back,Week 1,,,49.33,Travel Duffel,S0724,Laptop Bag,S0804,Daypack,S1004
+C046268,C2,held back,Week 1,,,48.26,Travel Duffel,S0715,Laptop Bag,S0825,Daypack,S1005
+C023199,C2,held back,Week 1,,,46.36,Travel Duffel,S0703,Laptop Bag,S0813,Daypack,S1003
+C007000,C2,held back,Week 1,,,45.75,Travel Duffel,S0719,Laptop Bag,S0829,Daypack,S1019
+C034627,C2,held back,Week 1,,,45.75,Travel Duffel,S0719,Laptop Bag,S0829,Daypack,S1019
+C006767,C2,held back,Week 1,,,44.11,Travel Duffel,S0712,Laptop Bag,S0802,Daypack,S1022
+C017099,C2,held back,Week 1,,,44.11,Travel Duffel,S0712,Laptop Bag,S0802,Daypack,S1022
+C003377,C2,held back,Week 1,,,42.72,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C019184,C2,held back,Week 1,,,42.72,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C032334,C2,held back,Week 1,,,42.72,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C018518,C2,held back,Week 1,,,42.69,Travel Duffel,S0712,Laptop Bag,S0802,Daypack,S1022
+C020390,C2,held back,Week 1,,,42.05,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C035646,C2,held back,Week 1,,,42.05,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C039959,C2,held back,Week 1,,,42.05,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C018520,C2,held back,Week 1,,,41.35,Office Bag,S0021,Handbag,S0511,Everyday Tote,S0301
+C019285,C2,held back,Week 1,,,41.26,Handbag,S0526,Flap Sling,S0126,Pouch,S0916
+C004368,C2,held back,Week 1,,,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C025504,C2,held back,Week 1,,,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C031591,C2,held back,Week 1,,,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C036485,C2,held back,Week 1,,,40.7,Office Bag,S0024,Handbag,S0504,Everyday Tote,S0304
+C041105,C2,held back,Week 1,,,40.63,Backpack,S0404,Travel Duffel,S0721,Laptop Bag,S0801
+C026785,C2,held back,Week 1,,,39.94,Handbag,S0526,Bucket Bag,S1116,Wallet,S0216
+C017589,C2,held back,Week 1,,,39.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C022267,C2,held back,Week 1,,,39.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C039250,C2,held back,Week 1,,,39.15,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0200
+C047504,C2,held back,Week 1,,,39.15,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C047704,C2,held back,Week 1,,,39.15,Laptop Bag,S0800,Flap Sling,S0100,Wallet,S0220
+C049469,C2,held back,Week 1,,,39.15,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C006193,C2,held back,Week 1,,,38.18,Travel Duffel,S0727,Laptop Bag,S0807,Daypack,S1017
+C001429,C2,held back,Week 1,,,38.08,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0229
+C033933,C2,held back,Week 1,,,38.08,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C005275,C2,held back,Week 1,,,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C014081,C2,held back,Week 1,,,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C014584,C2,held back,Week 1,,,37.89,Laptop Bag,S0800,Flap Sling,S0100,Wallet,S0220
+C019547,C2,held back,Week 1,,,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C024134,C2,held back,Week 1,,,37.89,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C030724,C2,held back,Week 1,,,37.89,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0200
+C037086,C2,held back,Week 1,,,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C041457,C2,held back,Week 1,,,37.89,Office Bag,S0009,Handbag,S0519,Everyday Tote,S0309
+C045633,C2,held back,Week 1,,,37.89,Laptop Bag,S0800,Flap Sling,S0120,Wallet,S0220
+C032814,C2,held back,Week 1,,,36.95,Travel Duffel,S0727,Laptop Bag,S0807,Daypack,S1017
+C045037,C2,held back,Week 1,,,36.88,Handbag,S0520,Flap Sling,S0120,Pouch,S0920
+C010076,C2,held back,Week 1,,,36.85,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C036022,C2,held back,Week 1,,,36.85,Laptop Bag,S0829,Flap Sling,S0109,Wallet,S0219
+C006285,C2,held back,Week 1,,,36.85,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C002606,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C002968,C2,held back,Week 1,,,36.75,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C007307,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C009422,C2,held back,Week 1,,,36.75,Handbag,S0515,Flap Sling,S0115,Pouch,S0915
+C013175,C2,held back,Week 1,,,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C015866,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C018837,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C019883,C2,held back,Week 1,,,36.75,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0214
+C023196,C2,held back,Week 1,,,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C028519,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C032185,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C032836,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C034078,C2,held back,Week 1,,,36.75,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C037280,C2,held back,Week 1,,,36.75,Handbag,S0519,Everyday Tote,S0310,Flap Sling,S0120
+C042196,C2,held back,Week 1,,,36.75,Handbag,S0515,Flap Sling,S0105,Pouch,S0915
+C043035,C2,held back,Week 1,,,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C045199,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C048417,C2,held back,Week 1,,,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C048779,C2,held back,Week 1,,,36.75,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C049430,C2,held back,Week 1,,,36.75,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C021494,C2,held back,Week 1,,,36.72,Travel Duffel,S0716,Laptop Bag,S0816,Daypack,S1026
+C024253,C2,held back,Week 1,,,36.27,Laptop Bag,S0817,Flap Sling,S0117,Wallet,S0227
+C003132,C2,held back,Week 1,,,36.21,Handbag,S0527,Flap Sling,S0107,Pouch,S0917
+C019760,C2,held back,Week 1,,,36.21,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C020069,C2,held back,Week 1,,,36.21,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C032371,C2,held back,Week 1,,,36.21,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C048796,C2,held back,Week 1,,,36.21,Handbag,S0527,Bucket Bag,S1127,Wallet,S0227
+C017070,C2,held back,Week 1,,,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C022467,C2,held back,Week 1,,,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C033625,C2,held back,Week 1,,,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C040055,C2,held back,Week 1,,,35.66,Office Bag,S0016,Handbag,S0516,Everyday Tote,S0306
+C033159,C2,held back,Week 1,,,35.62,Travel Duffel,S0720,Laptop Bag,S0800,Daypack,S1000
+C049046,C2,held back,Week 1,,,35.62,Travel Duffel,S0720,Laptop Bag,S0800,Daypack,S1000
+C001517,C2,held back,Week 1,,,35.57,Handbag,S0515,Flap Sling,S0105,Pouch,S0905
+C002538,C2,held back,Week 1,,,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C008838,C2,held back,Week 1,,,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C010326,C2,held back,Week 1,,,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C012931,C2,held back,Week 1,,,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C017508,C2,held back,Week 1,,,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C020909,C2,held back,Week 1,,,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C021916,C2,held back,Week 1,,,35.57,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C027245,C2,held back,Week 1,,,35.57,Handbag,S0519,Flap Sling,S0109,Pouch,S0909
+C027564,C2,held back,Week 1,,,35.57,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C031481,C2,held back,Week 1,,,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C033836,C2,held back,Week 1,,,35.57,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C037144,C2,held back,Week 1,,,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C040052,C2,held back,Week 1,,,35.57,Handbag,S0519,Bucket Bag,S1109,Wallet,S0219
+C041742,C2,held back,Week 1,,,35.57,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C043737,C2,held back,Week 1,,,35.57,Handbag,S0515,Bucket Bag,S1125,Wallet,S0215
+C043893,C2,held back,Week 1,,,35.57,Handbag,S0519,Flap Sling,S0109,Pouch,S0919
+C047864,C2,held back,Week 1,,,35.57,Laptop Bag,S0804,Flap Sling,S0124,Wallet,S0224
+C027062,C2,held back,Week 1,,,35.54,Travel Duffel,S0716,Laptop Bag,S0816,Daypack,S1026
+C000854,C2,held back,Week 1,,,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C009685,C2,held back,Week 1,,,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C020229,C2,held back,Week 1,,,35.05,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C026251,C2,held back,Week 1,,,35.05,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C033175,C2,held back,Week 1,,,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C040517,C2,held back,Week 1,,,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C040623,C2,held back,Week 1,,,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C042706,C2,held back,Week 1,,,35.05,Handbag,S0527,Flap Sling,S0117,Pouch,S0917
+C046835,C2,held back,Week 1,,,35.05,Handbag,S0527,Bucket Bag,S1127,Wallet,S0207
+C049684,C2,held back,Week 1,,,35.05,Handbag,S0527,Flap Sling,S0117,Pouch,S0927
+C000475,C2,held back,Week 1,,,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C007442,C2,held back,Week 1,,,34.95,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C009588,C2,held back,Week 1,,,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C018115,C2,held back,Week 1,,,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C019161,C2,held back,Week 1,,,34.95,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C032770,C2,held back,Week 1,,,34.95,Handbag,S0511,Flap Sling,S0111,Pouch,S0911
+C035128,C2,held back,Week 1,,,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C035834,C2,held back,Week 1,,,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C041866,C2,held back,Week 1,,,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C046165,C2,held back,Week 1,,,34.95,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C000725,C2,held back,Week 1,,,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C003219,C2,held back,Week 1,,,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C007940,C2,held back,Week 1,,,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C018126,C2,held back,Week 1,,,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C023801,C2,held back,Week 1,,,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C025973,C2,held back,Week 1,,,34.35,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C038864,C2,held back,Week 1,,,34.35,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C046757,C2,held back,Week 1,,,34.35,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C007992,C2,held back,Week 1,,,34.32,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C015415,C2,held back,Week 1,,,34.32,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0216
+C020519,C2,held back,Week 1,,,34.19,Everyday Tote,S0327,Flap Sling,S0117,Wallet,S0207
+C008561,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C009270,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C010887,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C014660,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0201
+C028027,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C029100,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C036767,C2,held back,Week 1,,,33.82,Handbag,S0511,Flap Sling,S0111,Pouch,S0921
+C037791,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C048912,C2,held back,Week 1,,,33.82,Handbag,S0511,Bucket Bag,S1111,Wallet,S0211
+C000080,C2,held back,Week 1,,,33.75,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C013610,C2,held back,Week 1,,,33.75,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0201
+C034915,C2,held back,Week 1,,,33.75,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C040186,C2,held back,Week 1,,,33.75,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C041668,C2,held back,Week 1,,,33.75,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C047923,C2,held back,Week 1,,,33.69,Office Bag,S0017,Handbag,S0527,Everyday Tote,S0307
+C006679,C2,held back,Week 1,,,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C008535,C2,held back,Week 1,,,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C021512,C2,held back,Week 1,,,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C025534,C2,held back,Week 1,,,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C028607,C2,held back,Week 1,,,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C031156,C2,held back,Week 1,,,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C038213,C2,held back,Week 1,,,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C048302,C2,held back,Week 1,,,33.63,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C048718,C2,held back,Week 1,,,33.63,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C003315,C2,held back,Week 1,,,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C016899,C2,held back,Week 1,,,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C024503,C2,held back,Week 1,,,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C027563,C2,held back,Week 1,,,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C034757,C2,held back,Week 1,,,33.24,Handbag,S0512,Flap Sling,S0102,Pouch,S0922
+C036086,C2,held back,Week 1,,,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C038420,C2,held back,Week 1,,,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C048098,C2,held back,Week 1,,,33.24,Handbag,S0512,Bucket Bag,S1122,Wallet,S0212
+C012587,C2,held back,Week 1,,,33.21,Laptop Bag,S0816,Flap Sling,S0106,Wallet,S0226
+C000231,C2,held back,Week 1,,,33.06,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C004558,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C011830,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C021187,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C022837,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C023914,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C032088,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C032971,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C038347,C2,held back,Week 1,,,33.06,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C044209,C2,held back,Week 1,,,33.06,Handbag,S0503,Flap Sling,S0113,Pouch,S0913
+C000270,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C004928,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C007744,C2,held back,Week 1,,,32.77,Everyday Tote,S0318,Handbag,S0504,Flap Sling,S0124
+C009538,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C014964,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C015862,C2,held back,Week 1,,,32.77,Everyday Tote,S0318,Handbag,S0515,Bucket Bag,S1125
+C020454,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0200
+C028730,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C029361,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C033580,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C039465,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C045085,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C045691,C2,held back,Week 1,,,32.77,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C010915,C2,held back,Week 1,,,32.66,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C017758,C2,held back,Week 1,,,32.66,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C022325,C2,held back,Week 1,,,32.66,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C027826,C2,held back,Week 1,,,32.66,Office Bag,S0006,Handbag,S0516,Everyday Tote,S0306
+C039464,C2,held back,Week 1,,,32.66,Office Bag,S0006,Handbag,S0516,Everyday Tote,S0306
+C041773,C2,held back,Week 1,,,32.66,Laptop Bag,S0801,Flap Sling,S0111,Wallet,S0211
+C046377,C2,held back,Week 1,,,32.66,Laptop Bag,S0808,Flap Sling,S0128,Wallet,S0208
+C016836,C2,held back,Week 1,,,32.6,Office Bag,S0017,Handbag,S0527,Everyday Tote,S0307
+C001394,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C005562,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C016489,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C019101,C2,held back,Week 1,,,32.54,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C023445,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1124,Wallet,S0224
+C025114,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C035070,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C035165,C2,held back,Week 1,,,32.54,Handbag,S0504,Flap Sling,S0104,Pouch,S0914
+C044689,C2,held back,Week 1,,,32.54,Handbag,S0504,Flap Sling,S0124,Pouch,S0914
+C048426,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C049884,C2,held back,Week 1,,,32.54,Handbag,S0504,Bucket Bag,S1104,Wallet,S0224
+C028554,C2,held back,Week 1,,,32.23,Everyday Tote,S0315,Flap Sling,S0105,Wallet,S0215
+C000203,C2,held back,Week 1,,,31.99,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C004709,C2,held back,Week 1,,,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C009773,C2,held back,Week 1,,,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C017674,C2,held back,Week 1,,,31.99,Handbag,S0503,Flap Sling,S0113,Pouch,S0913
+C017909,C2,held back,Week 1,,,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C022589,C2,held back,Week 1,,,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C030012,C2,held back,Week 1,,,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C031807,C2,held back,Week 1,,,31.99,Handbag,S0503,Flap Sling,S0113,Pouch,S0903
+C044326,C2,held back,Week 1,,,31.99,Handbag,S0503,Bucket Bag,S1103,Wallet,S0203
+C028792,C2,held back,Week 1,,,31.72,Office Bag,S0025,Handbag,S0515,Everyday Tote,S0305
+C001617,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C006407,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C008551,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C013934,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C015108,C2,held back,Week 1,,,31.71,Everyday Tote,S0318,Flap Sling,S0102,Wallet,S0212
+C015648,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C024158,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C031292,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0100,Wallet,S0220
+C042988,C2,held back,Week 1,,,31.71,Everyday Tote,S0310,Flap Sling,S0120,Wallet,S0220
+C048334,C2,held back,Week 1,,,31.71,Everyday Tote,S0318,Flap Sling,S0128,Wallet,S0208
+C045608,C2,held back,Week 1,,,31.44,Everyday Tote,S0322,Flap Sling,S0117,Wallet,S0207
+C013773,C2,held back,Week 1,,,31.35,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0227
+C043548,C2,held back,Week 1,,,31.35,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C049637,C2,held back,Week 1,,,31.35,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C030399,C2,held back,Week 1,,,31.19,Everyday Tote,S0311,Flap Sling,S0111,Wallet,S0211
+C029821,C2,held back,Week 1,,,31.16,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C005133,C2,held back,Week 1,,,30.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C015607,C2,held back,Week 1,,,30.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C044073,C2,held back,Week 1,,,30.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C015078,C2,held back,Week 1,,,30.63,Everyday Tote,S0319,Flap Sling,S0109,Wallet,S0219
+C032756,C2,held back,Week 1,,,30.63,Everyday Tote,S0319,Flap Sling,S0109,Wallet,S0219
+C035876,C2,held back,Week 1,,,30.53,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C036420,C2,held back,Week 1,,,30.53,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C003349,C2,held back,Week 1,,,30.34,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C026438,C2,held back,Week 1,,,30.34,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C042761,C2,held back,Week 1,,,30.34,Laptop Bag,S0807,Flap Sling,S0117,Wallet,S0207
+C046365,C2,held back,Week 1,,,30.15,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C047859,C2,held back,Week 1,,,30.15,Everyday Tote,S0317,Flap Sling,S0117,Wallet,S0207
+C022130,C2,held back,Week 1,,,30.13,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C046648,C2,held back,Week 1,,,30.13,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C014841,C2,held back,Week 1,,,29.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C038922,C2,held back,Week 1,,,29.79,Laptop Bag,S0825,Flap Sling,S0105,Wallet,S0215
+C045305,C2,held back,Week 1,,,29.79,Laptop Bag,S0825,Flap Sling,S0115,Wallet,S0215
+C011315,C2,held back,Week 1,,,29.55,Handbag,S0525,Flap Sling,S0105,Pouch,S0915
+C036775,C2,held back,Week 1,,,29.55,Laptop Bag,S0813,Flap Sling,S0113,Wallet,S0203
+C012972,C2,held back,Week 1,,,29.27,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C048977,C2,held back,Week 1,,,29.27,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C047815,C2,held back,Week 1,,,29.15,Office Bag,S0028,Handbag,S0508,Everyday Tote,S0308
+C000560,C2,held back,Week 1,,,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C005570,C2,held back,Week 1,,,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C011764,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C011919,C2,held back,Week 1,,,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C013731,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C014738,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C032378,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1120,Wallet,S0220
+C034724,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C037977,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C039103,C2,held back,Week 1,,,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C046436,C2,held back,Week 1,,,29.08,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C049650,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C049772,C2,held back,Week 1,,,29.08,Handbag,S0500,Bucket Bag,S1100,Wallet,S0200
+C016503,C2,held back,Week 1,,,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C023949,C2,held back,Week 1,,,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C024090,C2,held back,Week 1,,,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C038428,C2,held back,Week 1,,,28.96,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C000810,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C005800,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C006303,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C007476,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C009609,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0214
+C013016,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0229
+C014227,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C017268,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C017296,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C024054,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C028808,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C029836,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C031710,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C033629,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C033883,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C036307,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C037094,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C040838,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C041815,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C042346,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C045072,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0224
+C046954,C2,held back,Week 1,,,28.76,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C048102,C2,held back,Week 1,,,28.76,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C006430,C2,held back,Week 1,,,28.36,Office Bag,S0002,Handbag,S0512,Everyday Tote,S0312
+C004004,C2,held back,Week 1,,,28.32,Handbag,S0521,Flap Sling,S0111,Pouch,S0921
+C008009,C2,held back,Week 1,,,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C021152,C2,held back,Week 1,,,28.32,Handbag,S0521,Flap Sling,S0111,Pouch,S0921
+C022786,C2,held back,Week 1,,,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C031567,C2,held back,Week 1,,,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C040124,C2,held back,Week 1,,,28.32,Office Bag,S0010,Handbag,S0500,Everyday Tote,S0310
+C015829,C2,held back,Week 1,,,28.32,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C046260,C2,held back,Week 1,,,28.32,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C002623,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C006242,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C007112,C2,held back,Week 1,,,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C016428,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C016929,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C017657,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C019451,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C021471,C2,held back,Week 1,,,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C022803,C2,held back,Week 1,,,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0900
+C035179,C2,held back,Week 1,,,28.14,Handbag,S0500,Flap Sling,S0120,Pouch,S0920
+C035801,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C043788,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C045050,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C046090,C2,held back,Week 1,,,28.14,Handbag,S0500,Bucket Bag,S1100,Wallet,S0220
+C013498,C2,held back,Week 1,,,28.02,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C019512,C2,held back,Week 1,,,28.02,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C020395,C2,held back,Week 1,,,28.02,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C046223,C2,held back,Week 1,,,28.02,Office Bag,S0003,Handbag,S0503,Everyday Tote,S0303
+C001018,C2,held back,Week 1,,,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C008474,C2,held back,Week 1,,,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C011715,C2,held back,Week 1,,,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C018350,C2,held back,Week 1,,,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C027818,C2,held back,Week 1,,,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C036102,C2,held back,Week 1,,,28.01,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C000340,C2,held back,Week 1,,,27.95,Handbag,S0505,Bucket Bag,S1125,Wallet,S0225
+C002068,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0104,Wallet,S0224
+C002135,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C006148,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C008453,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C008768,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C011042,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C012827,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C013640,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C014485,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C014582,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C017833,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C020999,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C023671,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C024686,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C027643,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C032022,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C038017,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C041270,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C043062,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C045306,C2,held back,Week 1,,,27.83,Everyday Tote,S0304,Flap Sling,S0124,Wallet,S0224
+C047657,C2,held back,Week 1,,,27.83,Everyday Tote,S0309,Flap Sling,S0109,Wallet,S0219
+C036623,C2,held back,Week 1,,,27.64,Flap Sling,S0112,Everyday Tote,S0307,Wallet,S0207
+C036956,C2,held back,Week 1,,,27.56,Bucket Bag,S1119,Everyday Tote,S0304,Flap Sling,S0124
+C042737,C2,held back,Week 1,,,27.56,Everyday Tote,S0314,Flap Sling,S0124,Wallet,S0224
+C006510,C2,held back,Week 1,,,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C023753,C2,held back,Week 1,,,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C034731,C2,held back,Week 1,,,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C035589,C2,held back,Week 1,,,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C048950,C2,held back,Week 1,,,27.4,Flap Sling,S0120,Everyday Tote,S0310,Wallet,S0220
+C020430,C2,held back,Week 1,,,27.38,Handbag,S0509,Bucket Bag,S1109,Wallet,S0219
+C023577,C2,held back,Week 1,,,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C034509,C2,held back,Week 1,,,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C043392,C2,held back,Week 1,,,27.37,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C000150,C2,held back,Week 1,,,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C007176,C2,held back,Week 1,,,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C009107,C2,held back,Week 1,,,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0223
+C018255,C2,held back,Week 1,,,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C018680,C2,held back,Week 1,,,27.25,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0203
+C031006,C2,held back,Week 1,,,27.25,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C036117,C2,held back,Week 1,,,27.25,Everyday Tote,S0303,Office Bag,S0021,Handbag,S0511
+C005177,C2,held back,Week 1,,,27.16,Handbag,S0516,Flap Sling,S0126,Pouch,S0916
+C010795,C2,held back,Week 1,,,27.16,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C011011,C2,held back,Week 1,,,27.16,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C015266,C2,held back,Week 1,,,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C019359,C2,held back,Week 1,,,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0222
+C024281,C2,held back,Week 1,,,27.16,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C024650,C2,held back,Week 1,,,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C027751,C2,held back,Week 1,,,27.16,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C033806,C2,held back,Week 1,,,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C036961,C2,held back,Week 1,,,27.16,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C039489,C2,held back,Week 1,,,27.16,Handbag,S0516,Flap Sling,S0106,Pouch,S0916
+C044953,C2,held back,Week 1,,,27.16,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C010757,C2,held back,Week 1,,,27.1,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C010892,C2,held back,Week 1,,,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C014237,C2,held back,Week 1,,,27.1,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C020408,C2,held back,Week 1,,,27.1,Office Bag,S0012,Handbag,S0512,Everyday Tote,S0312
+C024524,C2,held back,Week 1,,,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C024788,C2,held back,Week 1,,,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C032516,C2,held back,Week 1,,,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C035215,C2,held back,Week 1,,,27.1,Handbag,S0522,Flap Sling,S0102,Pouch,S0922
+C040766,C2,held back,Week 1,,,27.1,Office Bag,S0015,Handbag,S0515,Everyday Tote,S0305
+C038454,C2,held back,Week 1,,,27.04,Handbag,S0505,Bucket Bag,S1125,Wallet,S0215
+C009215,C2,held back,Week 1,,,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C022855,C2,held back,Week 1,,,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C033971,C2,held back,Week 1,,,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C040153,C2,held back,Week 1,,,26.87,Flap Sling,S0105,Everyday Tote,S0309,Wallet,S0219
+C049642,C2,held back,Week 1,,,26.87,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C048109,C2,held back,Week 1,,,26.49,Office Bag,S0019,Handbag,S0519,Everyday Tote,S0309
+C004455,C2,held back,Week 1,,,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C027947,C2,held back,Week 1,,,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C047135,C2,held back,Week 1,,,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C049581,C2,held back,Week 1,,,26.48,Flap Sling,S0124,Everyday Tote,S0304,Wallet,S0224
+C005989,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C007650,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C011117,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C012920,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0223
+C020132,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C024625,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C029324,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0123,Wallet,S0203
+C033523,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C040646,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C045632,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C047794,C2,held back,Week 1,,,26.36,Everyday Tote,S0303,Flap Sling,S0113,Wallet,S0203
+C000941,C2,held back,Week 1,,,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C006112,C2,held back,Week 1,,,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C007766,C2,held back,Week 1,,,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C011330,C2,held back,Week 1,,,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C018158,C2,held back,Week 1,,,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C024781,C2,held back,Week 1,,,26.27,Handbag,S0516,Flap Sling,S0106,Pouch,S0903
+C026443,C2,held back,Week 1,,,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C031266,C2,held back,Week 1,,,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C033945,C2,held back,Week 1,,,26.27,Handbag,S0516,Flap Sling,S0106,Pouch,S0903
+C039155,C2,held back,Week 1,,,26.27,Laptop Bag,S0802,Flap Sling,S0102,Wallet,S0212
+C043557,C2,held back,Week 1,,,26.27,Handbag,S0516,Bucket Bag,S1126,Wallet,S0216
+C043784,C2,held back,Week 1,,,26.27,Handbag,S0516,Bucket Bag,S1116,Wallet,S0216
+C000393,C2,held back,Week 1,,,26.24,Everyday Tote,S0321,Flap Sling,S0117,Wallet,S0207
+C035291,C2,held back,Week 1,,,26.24,Everyday Tote,S0321,Handbag,S0500,Bucket Bag,S1100
+C036932,C2,held back,Week 1,,,25.99,Flap Sling,S0105,Everyday Tote,S0305,Wallet,S0215
+C029141,C2,held back,Week 1,,,25.95,Flap Sling,S0123,Handbag,S0504,Pouch,S0914
+C009955,C2,held back,Week 1,,,25.69,Handbag,S0517,Flap Sling,S0117,Pouch,S0917
+C033851,C2,held back,Week 1,,,25.36,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C043832,C2,held back,Week 1,,,25.11,Flap Sling,S0123,Handbag,S0515,Bucket Bag,S1125
+C022301,C2,held back,Week 1,,,24.8,Flap Sling,S0100,Everyday Tote,S0310,Wallet,S0220
+C002005,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C003120,C2,held back,Week 1,,,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C006231,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C012610,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C013378,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C016200,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C017680,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C018275,C2,held back,Week 1,,,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C021133,C2,held back,Week 1,,,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C024379,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C028007,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C029112,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C032170,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C032543,C2,held back,Week 1,,,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C036287,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C037591,C2,held back,Week 1,,,24.73,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C043678,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C048548,C2,held back,Week 1,,,24.73,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C025484,C2,held back,Week 1,,,24.6,Flap Sling,S0115,Handbag,S0523,Pouch,S0903
+C039158,C2,held back,Week 1,,,24.53,Office Bag,S0007,Handbag,S0527,Everyday Tote,S0307
+C009972,C2,held back,Week 1,,,23.97,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C011199,C2,held back,Week 1,,,23.97,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C014757,C2,held back,Week 1,,,23.97,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C018467,C2,held back,Week 1,,,23.97,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C025675,C2,held back,Week 1,,,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C026409,C2,held back,Week 1,,,23.97,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C035330,C2,held back,Week 1,,,23.97,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C044629,C2,held back,Week 1,,,23.97,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C000902,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C005152,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C008774,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C010202,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C010659,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C015016,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C016410,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C020045,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0126,Wallet,S0216
+C025748,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C028343,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0215
+C029256,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C036221,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0126,Wallet,S0216
+C036395,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0115,Wallet,S0215
+C037601,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0225
+C038805,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C039914,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C044037,C2,held back,Week 1,,,23.92,Everyday Tote,S0305,Flap Sling,S0105,Wallet,S0225
+C048373,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C049596,C2,held back,Week 1,,,23.92,Everyday Tote,S0306,Flap Sling,S0106,Wallet,S0216
+C028839,C2,held back,Week 1,,,23.4,Everyday Tote,S0320,Handbag,S0516,Bucket Bag,S1116
+C012392,C2,held back,Week 1,,,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C013729,C2,held back,Week 1,,,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C022067,C2,held back,Week 1,,,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C033470,C2,held back,Week 1,,,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C036074,C2,held back,Week 1,,,23.27,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C002409,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C005679,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C012769,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0121,Wallet,S0211
+C019568,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C021571,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C028031,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C036009,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C039021,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C047364,C2,held back,Week 1,,,23.21,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C004838,C2,held back,Week 1,,,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C009741,C2,held back,Week 1,,,23.19,Handbag,S0508,Flap Sling,S0118,Pouch,S0908
+C017839,C2,held back,Week 1,,,23.19,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C020202,C2,held back,Week 1,,,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C023647,C2,held back,Week 1,,,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C027853,C2,held back,Week 1,,,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C029297,C2,held back,Week 1,,,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C038304,C2,held back,Week 1,,,23.19,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C041119,C2,held back,Week 1,,,23.19,Handbag,S0508,Flap Sling,S0128,Pouch,S0908
+C046573,C2,held back,Week 1,,,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0208
+C047723,C2,held back,Week 1,,,23.19,Handbag,S0508,Bucket Bag,S1108,Wallet,S0218
+C040950,C2,held back,Week 1,,,22.77,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C007018,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0227
+C018234,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C021997,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C030003,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C031652,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C031661,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C034279,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C037710,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C039852,C2,held back,Week 1,,,22.71,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C002222,C2,held back,Week 1,,,22.51,Flap Sling,S0111,Handbag,S0516,Pouch,S0916
+C004052,C2,held back,Week 1,,,22.51,Flap Sling,S0110,Handbag,S0508,Pouch,S0908
+C008834,C2,held back,Week 1,,,22.51,Flap Sling,S0110,Handbag,S0519,Bucket Bag,S1109
+C046933,C2,held back,Week 1,,,22.51,Flap Sling,S0111,Everyday Tote,S0301,Wallet,S0211
+C009768,C2,held back,Week 1,,,22.45,Everyday Tote,S0301,Flap Sling,S0121,Wallet,S0211
+C017824,C2,held back,Week 1,,,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C022295,C2,held back,Week 1,,,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C037998,C2,held back,Week 1,,,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C041234,C2,held back,Week 1,,,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C047064,C2,held back,Week 1,,,22.45,Everyday Tote,S0301,Flap Sling,S0111,Wallet,S0211
+C000945,C2,held back,Week 1,,,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C001789,C2,held back,Week 1,,,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C002643,C2,held back,Week 1,,,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C020534,C2,held back,Week 1,,,22.17,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C000235,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C008577,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C013706,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C015361,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C025439,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0222
+C030363,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C040910,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C045960,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C049234,C2,held back,Week 1,,,22.04,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C002490,C2,held back,Week 1,,,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C006962,C2,held back,Week 1,,,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C010670,C2,held back,Week 1,,,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C014340,C2,held back,Week 1,,,22.02,Flap Sling,S0102,Everyday Tote,S0312,Wallet,S0212
+C049797,C2,held back,Week 1,,,22.02,Flap Sling,S0102,Everyday Tote,S0309,Wallet,S0219
+C001231,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C010969,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C012558,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C021109,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C022698,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0113,Wallet,S0203
+C025632,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C027494,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C028452,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C036707,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0113,Wallet,S0203
+C042904,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C049484,C2,held back,Week 1,,,21.96,Everyday Tote,S0307,Flap Sling,S0117,Wallet,S0207
+C007936,C2,held back,Week 1,,,21.54,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C037533,C2,held back,Week 1,,,21.54,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0229
+C046532,C2,held back,Week 1,,,21.54,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C028727,C2,held back,Week 1,,,21.44,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C041235,C2,held back,Week 1,,,21.44,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C043485,C2,held back,Week 1,,,21.44,Flap Sling,S0128,Everyday Tote,S0308,Wallet,S0208
+C003346,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C004852,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C006398,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C009208,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C018178,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C019121,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C030587,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C033466,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C041171,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C041545,C2,held back,Week 1,,,21.32,Everyday Tote,S0312,Flap Sling,S0102,Wallet,S0212
+C001533,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C007545,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C009667,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C011035,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C017845,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C021779,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C026876,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C029903,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C031940,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0118,Wallet,S0208
+C046456,C2,held back,Week 1,,,21.19,Everyday Tote,S0308,Flap Sling,S0118,Wallet,S0208
+C002688,C2,held back,Week 1,,,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C011215,C2,held back,Week 1,,,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C032259,C2,held back,Week 1,,,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C047823,C2,held back,Week 1,,,21.06,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C011943,C2,held back,Week 1,,,20.83,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C025966,C2,held back,Week 1,,,20.83,Flap Sling,S0109,Everyday Tote,S0309,Wallet,S0219
+C026389,C2,held back,Week 1,,,20.83,Flap Sling,S0109,Everyday Tote,S0303,Wallet,S0203
+C043423,C2,held back,Week 1,,,20.75,Flap Sling,S0121,Handbag,S0504,Pouch,S0914
+C014817,C2,held back,Week 1,,,20.72,Flap Sling,S0107,Handbag,S0512,Bucket Bag,S1122
+C012085,C2,held back,Week 1,,,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0223
+C026350,C2,held back,Week 1,,,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C032837,C2,held back,Week 1,,,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C039571,C2,held back,Week 1,,,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C042040,C2,held back,Week 1,,,20.62,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C004789,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C012119,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C016421,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0118,Wallet,S0208
+C021072,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0218
+C023368,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0118,Wallet,S0208
+C025442,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C037308,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0128,Wallet,S0208
+C038586,C2,held back,Week 1,,,20.5,Everyday Tote,S0308,Flap Sling,S0109,Wallet,S0219
+C025088,C2,held back,Week 1,,,20.37,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C033974,C2,held back,Week 1,,,20.37,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C048993,C2,held back,Week 1,,,20.37,Flap Sling,S0117,Everyday Tote,S0307,Wallet,S0207
+C010143,C2,held back,Week 1,,,19.94,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C013909,C2,held back,Week 1,,,19.94,Flap Sling,S0113,Laptop Bag,S0825,Wallet,S0215
+C035256,C2,held back,Week 1,,,19.94,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C036700,C2,held back,Week 1,,,19.94,Flap Sling,S0113,Everyday Tote,S0303,Wallet,S0203
+C049082,C2,held back,Week 1,,,19.94,Flap Sling,S0113,Handbag,S0508,Bucket Bag,S1108
+C010950,C2,held back,Week 1,,,18.45,Flap Sling,S0103,Handbag,S0511,Bucket Bag,S1111
+C002347,C2,held back,Week 1,,,17.43,Flap Sling,S0106,Everyday Tote,S0326,Wallet,S0226
+C007415,C2,held back,Week 1,,,17.43,Flap Sling,S0106,Handbag,S0503,Bucket Bag,S1103
+C007800,C2,held back,Week 1,,,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C019306,C2,held back,Week 1,,,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C037477,C2,held back,Week 1,,,17.43,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C000215,C2,held back,Week 1,,,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C021393,C2,held back,Week 1,,,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C029870,C2,held back,Week 1,,,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C035454,C2,held back,Week 1,,,16.86,Flap Sling,S0106,Everyday Tote,S0306,Wallet,S0216
+C025723,C2,held back,Week 1,,,15.73,Wallet,S0219,Office Bag,S0010,Handbag,S0500
+C032741,C2,held back,Week 1,,,13.0,Wallet,S0210,Office Bag,S0016,Handbag,S0516
+C041602,C2,held back,Week 1,,,12.89,Wallet,S0211,Office Bag,S0009,Handbag,S0519
+C023652,C2,held back,Week 1,,,11.9,Wallet,S0214,Office Bag,S0021,Handbag,S0511
+C002839,C2,held back,Week 1,,,10.52,Pouch,S0907,Everyday Tote,S0307,Flap Sling,S0117

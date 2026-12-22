@@ -1,0 +1,14 @@
+table,issue,rows_affected,share_of_table,how_it_is_handled
+all,"Repeated keys, or rows that do not join",0,0.0%,None found. Checked again on every run.
+orders,Order totals that do not add up,0,0.0%,None found. Checked again on every run.
+orders,"Still pending, placed 21 June 2026 to 30 June 2026",465,0.7%,"Not counted as purchases. They touch 81 one-order customers, who are flagged Unresolved and not contacted."
+orders,Later statuses would leak the future into past dates,70533,99.3%,Status is rebuilt for each past date using status_date. An outcome known later counts as pending.
+customer_engagement,"Exact duplicate rows, all product views",20843,8.1%,Kept. Two views on one day predict buying as well as views on two days (section 7).
+customer_engagement,Events before the customer's first order,111276,43.1%,Not counted as repeat interest. Only views after the last order count.
+customer_engagement,Events before the product's launch date,169,0.1%,"Kept. The cause is unknown, and there are too few to matter."
+customers,No acquisition source,1964,3.9%,"Shown as Unknown, as the data dictionary says."
+customers,Registration date always equals first order date,50000,100.0%,Not used as a separate input. It also means people who never ordered are missing from the data.
+customers,No WhatsApp and no email consent,1002,2.0%,"Never contacted. Consent is a snapshot, so it is never a model input."
+product_master,Unavailable at the as-of date,48,10.7%,"Never recommended. A substitute is chosen. Stock is a snapshot, so it is never used in past tests."
+crm_campaign_history,In the message group but never sent the email,481,1.6%,"Groups are compared as assigned, not as sent (section 15)."
+loyalty,Orders that used points but were not delivered,428,0.6%,"The loyalty file has delivered orders only, so it does not show whether these points were given back."

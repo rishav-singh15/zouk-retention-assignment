@@ -1,0 +1,20 @@
+as_of_date,section,item,customers,predicted_buyers,actual_buyers,predicted_rate,actual_rate
+2026-05-19,total,all customers,33520,347.5,307,0.01037,0.00916
+2026-05-19,top of the list,"model, top 1000",1000,160.8,134,0.16076,0.134
+2026-05-19,top of the list,"most recent first, top 1000",1000,,97,,0.097
+2026-05-19,top of the list,"model, top 5000",5000,259.5,227,0.0519,0.0454
+2026-05-19,top of the list,"most recent first, top 5000",5000,,178,,0.0356
+2026-05-19,by predicted chance,under 0.1%,20418,0.7,0,3e-05,0.0
+2026-05-19,by predicted chance,0.1-1%,3104,23.3,20,0.00751,0.00644
+2026-05-19,by predicted chance,1-2%,6832,97.9,101,0.01433,0.01478
+2026-05-19,by predicted chance,2-5%,2034,57.5,45,0.02829,0.02212
+2026-05-19,by predicted chance,5-10%,682,50.2,49,0.07365,0.07185
+2026-05-19,by predicted chance,10-25%,336,48.5,31,0.14427,0.09226
+2026-05-19,by predicted chance,over 25%,114,69.3,61,0.60825,0.53509
+2026-05-19,by segment,Quiet,7037,95.2,85,0.01353,0.01208
+2026-05-19,by segment,Browsing,753,76.0,40,0.10097,0.05312
+2026-05-19,by segment,New,1217,70.2,77,0.0577,0.06327
+2026-05-19,by segment,Closing window,3973,50.9,52,0.01281,0.01309
+2026-05-19,by segment,Ready to buy,39,36.9,38,0.94545,0.97436
+2026-05-19,by segment,Unresolved,83,17.6,15,0.21175,0.18072
+2026-05-19,by segment,Dormant,20418,0.7,0,3e-05,0.0

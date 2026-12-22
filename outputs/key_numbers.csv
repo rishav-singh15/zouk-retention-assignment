@@ -1,0 +1,127 @@
+notebook,name,value,meaning
+NB1,one_order_customers,35224.0,Customers with exactly one delivered order
+NB1,repeat_customers,11411.0,Customers with two or more delivered orders
+NB1,delivered_orders,65509.0,Delivered orders
+NB1,pending_orders,465.0,Orders still pending at the as-of date
+NB1,repeat_rate_180d,0.2299,Share of mature customers with a second delivered order within 180 days
+NB1,pending_one_order_customers,81.0,One-order customers who also have a pending order
+NB1,events_before_first_order_share,0.431,Share of engagement events before the first order
+NB1,training_rows,399882.0,Past checks: one customer on one of the 19 past dates
+NB1,training_buyers,6076.0,Past checks where the customer bought in the next 30 days
+NB1,movement_date_unknown_buyers,32.0,Customers whose 30-day outcome after the movement date depends only on a pending order
+NB1,median_days_to_second_order,24.0,Median days from first to second delivered order
+NB1,second_order_within_30d,0.5961,Share of second orders that came within 30 days
+NB1,checks_beyond_260_days,156920.0,Past checks more than 260 days after the last order
+NB1,buyers_beyond_260_days,0.0,Buyers among those checks
+NB1,repeat_buyer_share,0.2447,Repeat buyers as a share of customers with a delivered order
+NB1,repeat_buyer_contribution_share,0.4475,Share of contribution from repeat buyers
+NB1,repeat_buyer_30d_rate_90d,0.0634,30-day reorder rate of repeat buyers whose last order was within 90 days
+NB1,repeat_view_cases,740.0,Past checks where the customer had viewed the same product twice
+NB1,repeat_view_buyers,704.0,How many of them bought within 30 days
+NB1,browsed_share_week1_buyers,0.6966,Share of buyers in days 1-7 who had browsed beforehand
+NB1,browsed_share_later_buyers,0.0315,Share of buyers in days 8-30 who had browsed beforehand
+NB1,repeat_rate_180d_wallet,0.3265,"180-day repeat rate, first product category: Wallet"
+NB1,repeat_rate_180d_office_bag,0.2975,"180-day repeat rate, first product category: Office Bag"
+NB1,repeat_rate_180d_backpack,0.1401,"180-day repeat rate, first product category: Backpack"
+NB1,repeat_rate_180d_luggage,0.1142,"180-day repeat rate, first product category: Luggage"
+NB1,top3_next_category_coverage,0.7431,Second orders covered by the top three next categories
+NB1,top3_best_seller_coverage,0.4193,Second orders covered by the three best-selling categories
+NB1,same_print_share,0.4818,Second orders that keep the first order's print
+NB1,bogo_contribution,113.57,"Average contribution per delivered BOGO order, rupees"
+NB1,one_item_sale_contribution,415.83,The same for one sling or wallet on sale
+NB1,one_item_full_contribution,651.19,The same for one sling or wallet at full price
+NB1,bogo_loss_share,0.1823,Share of BOGO orders with negative contribution
+NB1,bogo_break_even,0.2731,Share of BOGO buyers who would need to buy one sale item anyway for BOGO to break even
+NB1,bogo_second_order_full_price,0.6432,Share of BOGO buyers' second orders that are at full price
+NB1,return_rate_cod,0.0696,Share of settled COD orders that were returned
+NB1,return_rate_prepaid,0.0351,Share of settled prepaid orders that were returned
+NB1,segment_ready_to_buy,30.0,One-order customers in Ready to buy at the as-of date
+NB1,segment_browsing,868.0,One-order customers in Browsing at the as-of date
+NB1,segment_new,1145.0,One-order customers in New at the as-of date
+NB1,segment_quiet,6350.0,One-order customers in Quiet at the as-of date
+NB1,segment_closing_window,4364.0,One-order customers in Closing window at the as-of date
+NB1,segment_unresolved,81.0,One-order customers in Unresolved at the as-of date
+NB1,segment_dormant,22386.0,One-order customers in Dormant at the as-of date
+NB1,welcome_rate_message,0.0482,"30-day buy rate, welcome campaign message group as assigned"
+NB1,welcome_rate_control,0.0452,"30-day buy rate, welcome campaign control group"
+NB1,welcome_gap_points,0.3,Gap in percentage points
+NB1,welcome_gap_low,-0.31,"Lower end of the 95% range, percentage points"
+NB1,welcome_gap_high,0.91,"Upper end of the 95% range, percentage points"
+NB2,test_customers,33520.0,"Customers scored on the main test date, 19 May 2026"
+NB2,test_buyers,307.0,Buyers in the 30 days after the main test date
+NB2,auc_rfm,0.836,"AUC on the main test date, RFM score"
+NB2,top1000_rfm,31.0,"Buyers in the top 1,000 on the main test date, RFM score"
+NB2,top5000_rfm,159.0,"Buyers in the top 5,000 on the main test date, RFM score"
+NB2,auc_recency,0.867,"AUC on the main test date, Recency"
+NB2,top1000_recency,97.0,"Buyers in the top 1,000 on the main test date, Recency"
+NB2,top5000_recency,178.0,"Buyers in the top 5,000 on the main test date, Recency"
+NB2,auc_model,0.91,"AUC on the main test date, Logistic regression"
+NB2,top1000_model,134.0,"Buyers in the top 1,000 on the main test date, Logistic regression"
+NB2,top5000_model,227.0,"Buyers in the top 5,000 on the main test date, Logistic regression"
+NB2,auc_boosting,0.909,"AUC on the main test date, Gradient boosting"
+NB2,top1000_boosting,143.0,"Buyers in the top 1,000 on the main test date, Gradient boosting"
+NB2,top5000_boosting,225.0,"Buyers in the top 5,000 on the main test date, Gradient boosting"
+NB2,lift_top5000_model,4.96,"How many times better than random the model's top 5,000 is"
+NB2,gain_low,31.0,"Extra buyers over recency in the top 5,000, low end of the 95% range"
+NB2,gain_high,67.0,"Extra buyers over recency in the top 5,000, high end of the 95% range"
+NB2,tests_predicted_buyers,1687.0,Buyers predicted across the five test dates
+NB2,tests_actual_buyers,1616.0,Buyers found across the five test dates
+NB2,expected_july_buyers,332.0,Buyers the model expects in the 30 days after the as-of date
+NB2,expected_july_buyers_if_browsing_stays_low,302.0,"The same, if browsers buy at the rate of the last three past dates"
+NB2,browsing_rate_first_date,0.1844,"Browsing segment, 30-day buy rate on the first past date"
+NB2,browsing_rate_last_date,0.0531,"Browsing segment, 30-day buy rate on the last past date"
+NB2,rec_category_best_seller,0.2113,Right category for past buyers: Best seller for everyone
+NB2,rec_product_best_seller,0.0089,Right product for past buyers: Best seller for everyone
+NB2,rec_category_next_category,0.2509,"Right category for past buyers: Next category, same print"
+NB2,rec_product_next_category,0.0483,"Right product for past buyers: Next category, same print"
+NB2,rec_category_full_rule,0.4223,"Right category for past buyers: Full rule, viewed product first"
+NB2,rec_product_full_rule,0.2603,"Right product for past buyers: Full rule, viewed product first"
+NB2,rec_category_three_picks,0.7489,"Right category for past buyers: Full rule, all three picks"
+NB2,rec_product_three_picks,0.3273,"Right product for past buyers: Full rule, all three picks"
+NB2,rec_product_with_view,0.8796,Right product when the buyer had a recent view
+NB2,rec_product_without_view,0.0487,Right product when the buyer had no recent view
+NB2,picks_viewed_product,1312.0,One-order customers whose main pick came from the rule: viewed product
+NB2,picks_substitute,97.0,One-order customers whose main pick came from the rule: substitute
+NB2,picks_next_category,33815.0,One-order customers whose main pick came from the rule: next category
+NB3,can_be_contacted,10637.0,One-order customers who can be contacted
+NB3,eligible_C1,7251.0,Customers eligible for C1 Second bag
+NB3,week1_message_C1,3200.0,"Week 1 messages, C1"
+NB3,week1_held_back_C1,3200.0,"Week 1 held back, C1"
+NB3,past_buy_rate_C1,0.0233,Past 30-day buy rate of customers like C1
+NB3,eligible_C2,1845.0,Customers eligible for C2 Repeat buyers
+NB3,week1_message_C2,922.0,"Week 1 messages, C2"
+NB3,week1_held_back_C2,923.0,"Week 1 held back, C2"
+NB3,past_buy_rate_C2,0.0634,Past 30-day buy rate of customers like C2
+NB3,eligible_C3,585.0,Customers eligible for C3 BOGO buyers
+NB3,week1_message_C3,292.0,"Week 1 messages, C3"
+NB3,week1_held_back_C3,293.0,"Week 1 held back, C3"
+NB3,past_buy_rate_C3,0.0243,Past 30-day buy rate of customers like C3
+NB3,eligible_C4,2801.0,Customers eligible for C4 Closing window
+NB3,week1_message_C4,586.0,"Week 1 messages, C4"
+NB3,week1_held_back_C4,586.0,"Week 1 held back, C4"
+NB3,past_buy_rate_C4,0.0164,Past 30-day buy rate of customers like C4
+NB3,week1_messages,5000.0,Customers messaged in week 1
+NB3,week1_held_back,5002.0,Customers held back in week 1
+NB3,week1_whatsapp,4481.0,Week 1 messages on WhatsApp
+NB3,week1_email,519.0,Week 1 messages by email
+NB3,buyers_without_message,169.4,Buyers expected in the message group without any message
+NB3,buyers_without_message_if_browsing_stays_low,155.1,"The same, if browsers buy at their recent lower rate"
+NB3,priority_list_overlap,0.5603,Share of the top C1 list that stays the same under the other lift assumption
+NB3,month_messages,7365.0,"Messages in July, weeks 2 to 4 estimated"
+NB3,smallest_gap_points,1.09,"Smallest gap week 1 can detect, percentage points"
+NB3,smallest_lift,0.321,The same as a lift
+NB3,needed_for_20pct_lift,12300.0,Customers needed per group to detect a 20% lift
+NB3,break_even_lift,0.0396,Lift at which a message with no discount pays for itself
+NB3,break_even_lift_coupon,0.1971,Lift at which a message with a coupon pays for itself
+NB3,profit_no_discount_lift_0,-5100.0,"Week 1 extra contribution at a 0% lift, no discount, rupees"
+NB3,profit_coupon_lift_0,-22042.0,"Week 1 extra contribution at a 0% lift, with coupon, rupees"
+NB3,profit_no_discount_lift_5,1338.0,"Week 1 extra contribution at a 5% lift, no discount, rupees"
+NB3,profit_coupon_lift_5,-16451.0,"Week 1 extra contribution at a 5% lift, with coupon, rupees"
+NB3,profit_no_discount_lift_10,7776.0,"Week 1 extra contribution at a 10% lift, no discount, rupees"
+NB3,profit_coupon_lift_10,-10860.0,"Week 1 extra contribution at a 10% lift, with coupon, rupees"
+NB3,profit_no_discount_lift_20,20652.0,"Week 1 extra contribution at a 20% lift, no discount, rupees"
+NB3,profit_coupon_lift_20,321.0,"Week 1 extra contribution at a 20% lift, with coupon, rupees"
+NB3,profit_no_discount_lift_30,33528.0,"Week 1 extra contribution at a 30% lift, no discount, rupees"
+NB3,profit_coupon_lift_30,11503.0,"Week 1 extra contribution at a 30% lift, with coupon, rupees"
+NB3,cost_of_holding_back,13100.0,"Contribution missed by holding back, if the true lift is 10%, rupees"
+NB3,cost_of_holding_back_net,7998.0,"The same, after the message cost saved, rupees"

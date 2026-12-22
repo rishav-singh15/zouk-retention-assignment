@@ -1,0 +1,42 @@
+# Every number that someone might want to change lives here.
+# The notebooks and check_july.py read this file and never repeat a value in code.
+
+# --- Dates and data ---
+as_of_date: 2026-06-30          # the day treated as "today"
+data_dir: data/Zouk_Candidate_Package
+random_seed: 42
+
+# --- Past dates used for training and testing ---
+horizon_days: 30                # days a customer has to buy
+settle_days: 12                 # extra days for orders to be delivered, returned or cancelled
+snapshot_count: 19              # number of past dates
+snapshot_step_days: 30          # days between past dates
+test_dates: [2025-06-30, 2025-09-21, 2025-11-20, 2026-02-18, 2026-05-19]
+movement_date: 2026-05-31       # segments are compared between this date and as_of_date
+
+# --- Customer behaviour rules ---
+browse_window_days: 7           # a view counts as recent for this many days
+fresh_view_days: 2              # a recent view is "fresh" up to this many days old
+recent_message_days: 7
+dormant_after_days: 260
+latest_contact_day: 230
+new_until_day: 30
+quiet_until_day: 180
+repeat_buyer_max_days: 90
+bestseller_window_days: 90
+
+# --- Week 1 and contact limits ---
+week1_start: 2026-07-01
+week1_end: 2026-07-07
+week1_contact_cap: 5000
+c1_week1_pool: 6400
+follow_up_gap_days: 14
+max_messages_30d: 2
+
+# --- Money, in rupees ---
+message_cost_inr: 1.02
+order_net_revenue_inr: 1558
+order_product_cost_inr: 798
+coupon_inr: 100
+lift_scenarios: [0, 0.05, 0.10, 0.20, 0.30]
+opt_out_stop_rate: 0.01

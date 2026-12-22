@@ -1,0 +1,13 @@
+buyers,number_of_buyers,rule,right_category,right_product
+all buyers,3914,Best seller for everyone,0.2113,0.0089
+all buyers,3914,"Next category, same print",0.2509,0.0483
+all buyers,3914,"Full rule, viewed product first",0.4223,0.2603
+all buyers,3914,"Full rule, all three picks",0.7489,0.3273
+with a recent view,997,Best seller for everyone,0.2136,0.011
+with a recent view,997,"Next category, same print",0.2427,0.0471
+with a recent view,997,"Full rule, viewed product first",0.9157,0.8796
+with a recent view,997,"Full rule, all three picks",0.9529,0.8907
+without a recent view,2917,Best seller for everyone,0.2105,0.0082
+without a recent view,2917,"Next category, same print",0.2537,0.0487
+without a recent view,2917,"Full rule, viewed product first",0.2537,0.0487
+without a recent view,2917,"Full rule, all three picks",0.6791,0.1347

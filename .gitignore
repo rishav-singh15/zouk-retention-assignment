@@ -1,0 +1,8 @@
+data/*
+!data/.gitkeep
+.venv/
+outputs/interim/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*[Bb]lueprint*

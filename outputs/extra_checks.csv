@@ -1,0 +1,9 @@
+check,measure,result,sample_size,p_value,verdict,what_to_do,note
+Acquisition cohorts,180-day repeat rate by quarter of first order,22.0% to 23.8% across 6 quarters,35779,0.11,No real difference,Do not target by cohort,"A link, not a cause. Synthetic data"
+Acquisition cohorts,180-day repeat rate by source,"22.5% to 23.9% across 6 sources. Contribution per customer ₹1,045 to ₹1,099",35779,0.92,No real difference,Do not target by source,"A link, not a cause. Synthetic data"
+Basket affinity,"180-day repeat rate, two items against one","23.1% against 22.9%. Contribution per order ₹1,155 against ₹810",33035,0.77,No real difference,Suggest a matching wallet or pouch at checkout. Keep it out of the July campaigns,"A link, not a cause. Synthetic data"
+Loyalty points,"Third order within 180 days, points used on the second order or not",36.3% against 37.7%,8287,0.22,No real difference,"Use points only as a reminder in campaign C4, labelled as a test","A link, not a cause. Synthetic data"
+Returns,"Return rate, COD against prepaid",7.0% against 3.5%,70533,below 0.001,Real difference,Encourage prepaid,"A link, not a cause. Synthetic data"
+Returns,Return rate by category,4.1% to 5.3%,70533,0.50,No real difference,No action,"A link, not a cause. Synthetic data"
+Returns,Return rate by promotion,4.7% to 4.9%,70533,0.28,No real difference,No action,"A link, not a cause. Synthetic data"
+Returns,"Delivered order within 180 days, after a returned or a delivered first order",14.8% against 22.7%,37214,below 0.001,Real difference,Put a service message after a return on the roadmap,"A link, not a cause. Synthetic data"

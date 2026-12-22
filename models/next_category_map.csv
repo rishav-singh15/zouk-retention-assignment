@@ -1,0 +1,46 @@
+as_of_date,first_category,next_category,customers,share,category_margin,share_x_margin,recommend_first
+2026-06-30,Accessories,Flap Sling,75,0.3,777.88,233.36,1
+2026-06-30,Accessories,Everyday Tote,59,0.236,950.78,224.38,0
+2026-06-30,Accessories,Accessories,49,0.196,281.27,55.13,0
+2026-06-30,Backpack,Daypack,138,0.25,900.0,225.0,0
+2026-06-30,Backpack,Travel Duffel,126,0.2283,1425.58,325.4,1
+2026-06-30,Backpack,Laptop Bag,113,0.2047,1142.46,233.87,0
+2026-06-30,Baguette,Flap Sling,103,0.2747,777.88,213.66,1
+2026-06-30,Baguette,Baguette,102,0.272,804.43,218.8,0
+2026-06-30,Baguette,Everyday Tote,77,0.2053,950.78,195.23,0
+2026-06-30,Bucket Bag,Flap Sling,81,0.2709,777.88,210.73,0
+2026-06-30,Bucket Bag,Everyday Tote,73,0.2441,950.78,232.13,1
+2026-06-30,Bucket Bag,Bucket Bag,65,0.2174,953.51,207.28,0
+2026-06-30,Crossbody,Flap Sling,87,0.2522,777.88,196.16,0
+2026-06-30,Crossbody,Everyday Tote,86,0.2493,950.78,237.01,1
+2026-06-30,Crossbody,Crossbody,74,0.2145,811.99,174.17,0
+2026-06-30,Daypack,Flap Sling,75,0.2941,777.88,228.79,0
+2026-06-30,Daypack,Everyday Tote,65,0.2549,950.78,242.36,1
+2026-06-30,Daypack,Daypack,52,0.2039,900.0,183.53,0
+2026-06-30,Everyday Tote,Flap Sling,283,0.2596,777.88,201.96,0
+2026-06-30,Everyday Tote,Handbag,273,0.2505,1035.32,259.3,1
+2026-06-30,Everyday Tote,Pouch,243,0.2229,384.12,85.63,0
+2026-06-30,Flap Sling,Wallet,447,0.2501,480.4,120.17,0
+2026-06-30,Flap Sling,Handbag,445,0.249,1035.32,257.82,1
+2026-06-30,Flap Sling,Bucket Bag,371,0.2076,953.51,197.96,0
+2026-06-30,Handbag,Flap Sling,221,0.2848,777.88,221.54,0
+2026-06-30,Handbag,Everyday Tote,186,0.2397,950.78,227.89,1
+2026-06-30,Handbag,Handbag,176,0.2268,1035.32,234.81,0
+2026-06-30,Laptop Bag,Flap Sling,128,0.2998,777.88,233.18,1
+2026-06-30,Laptop Bag,Laptop Bag,107,0.2506,1142.46,286.28,0
+2026-06-30,Laptop Bag,Everyday Tote,102,0.2389,950.78,227.12,0
+2026-06-30,Luggage,Everyday Tote,36,0.3103,950.78,295.07,1
+2026-06-30,Luggage,Flap Sling,36,0.3103,777.88,241.41,0
+2026-06-30,Luggage,Luggage,24,0.2069,2239.05,463.25,0
+2026-06-30,Office Bag,Flap Sling,722,0.2797,777.88,217.6,0
+2026-06-30,Office Bag,Wallet,647,0.2507,480.4,120.43,0
+2026-06-30,Office Bag,Laptop Bag,632,0.2449,1142.46,279.75,1
+2026-06-30,Pouch,Everyday Tote,158,0.2921,950.78,277.68,1
+2026-06-30,Pouch,Flap Sling,144,0.2662,777.88,207.05,0
+2026-06-30,Pouch,Pouch,103,0.1904,384.12,73.13,0
+2026-06-30,Travel Duffel,Flap Sling,91,0.2638,777.88,205.18,0
+2026-06-30,Travel Duffel,Everyday Tote,83,0.2406,950.78,228.74,1
+2026-06-30,Travel Duffel,Travel Duffel,80,0.2319,1425.58,330.57,0
+2026-06-30,Wallet,Office Bag,474,0.2835,1111.25,315.03,1
+2026-06-30,Wallet,Everyday Tote,390,0.2333,950.78,221.77,0
+2026-06-30,Wallet,Handbag,377,0.2255,1035.32,233.44,0

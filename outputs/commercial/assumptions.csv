@@ -1,0 +1,9 @@
+assumption,value,source
+Messages sent,5000,activation_week1.csv
+Buyers expected without any message,169.42,Sum of the predicted chances of the message group
+Net revenue per order (₹),1558,"Average delivered second order, config.yaml"
+Product cost per order (₹),798,"Average delivered second order, config.yaml"
+"Other cost per order: shipping, fees, returns (₹)",0,"Not in the data, so 0. Please add Zouk's own figure"
+Cost per message (₹),1.02,Meta's published WhatsApp marketing rate for India plus 18% GST. Also used for email
+Coupon value (₹),100,"Assumption, to show the effect of a discount"
+Opt-out rate that stops a campaign,0.01,"Assumption, a customer-experience guardrail"
