@@ -30,8 +30,8 @@ week1_start: 2026-07-01
 week1_end: 2026-07-07
 week1_contact_cap: 5000
 c1_week1_pool: 6400
-follow_up_gap_days: 14
-max_messages_30d: 2
+follow_up_gap_days: 14          # July follow-ups only, see docs/experiment_design.md
+max_messages_30d: 2             # July plan only, not a limit across all campaigns
 
 # --- Money, in rupees ---
 message_cost_inr: 1.02

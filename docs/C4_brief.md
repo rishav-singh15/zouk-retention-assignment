@@ -1,36 +1,25 @@
-# C4 Closing window
+# C4: One reminder before the buying window closes
 
-**Reach customers before they stop buying, with a reminder of points they already have.**
+*Synthetic data. No message has been sent.*
 
-*All customers and orders are synthetic. No message has been sent, and no result describes Zouk's real performance.*
+**Goal:** an order before day 260, when buying stops in this data.
 
-## Objective
+## Why I would test this
 
-An order before day 260, when buying stops.
+Winning back customers who left long ago sounds attractive, but this data gives no sign that it works: nobody bought more than 260 days after their last order. The chance starts to fade around day 240.
 
-## Supporting evidence
+The exact day is probably a feature of the synthetic data. The practical question is still a good one: is it better to reach people shortly before they go quiet for good?
 
-- In 156,920 past checks, nobody bought more than 260 days after their last order.
-- The chance of buying starts to fade around day 240, so a message after that is too late. That is why this campaign stops at day 230.
-- 1.6% of customers at 181 to 230 days bought within 30 days on past dates.
+## What the data suggests
 
-These are links, not causes.
+- 1.6% of customers at 181 to 230 days bought within 30 days. After day 260 it was 0 in 156,920 past checks.
+- Loyalty points show no clear effect on coming back: 36.3% of people who used them ordered again, against 37.7% of others (p = 0.22). So the points reminder is an open question, not a proven tool.
 
-## Who is in
+## Audience
 
-- Exactly one delivered order, BOGO or not
-- 181 to 230 days since the last order of any status
+**Included:** exactly one delivered order, BOGO or not, and 181 to 230 days since the last order of any status on 30 June 2026.
 
-## Who is out
-
-- An order is still pending
-- No WhatsApp or email consent
-- Messaged between 24 and 30 June 2026
-- Viewed the same product twice since the last order. 95% of such customers bought within 30 days without this campaign
-
-Each customer fits only one campaign, so nobody can get two competing messages.
-
-## Audience size
+**Left out:** customers with a pending order, no WhatsApp or email consent, a marketing message between 24 and 30 June 2026, or two views of the same product since their last order.
 
 | Group | Customers |
 |---|---:|
@@ -39,44 +28,32 @@ Each customer fits only one campaign, so nobody can get two competing messages.
 | Held back at random | 586 |
 | Waiting for week 2 | 1,629 |
 
-**Week 1 pool:** The 1,172 closest to day 230, because they have the least time left. The rest wait for week 2.
+Customer list: `outputs/campaigns/C4_audience.csv`
 
-Audience file: `outputs/campaigns/C4_audience.csv`
+Week 1 takes the 1,172 people closest to day 230, because they have the least time left.
 
-## Product
+## What they would see
 
-The best next product, plus their points balance. The median balance in the message group is 79 points, and every customer's balance is in the audience file.
+The best next product, with a reminder of the points they already have. The median balance in the message group is 79 points, and the customer list shows every balance. The most common main picks are Everyday Tote 30%, Handbag 27%, Laptop Bag 15%.
 
-Most common main picks in week 1: Everyday Tote 30%, Handbag 27%, Laptop Bag 15%.
+## Timing, channel and frequency
 
-## Timing
+- **When:** 1 to 7 July 2026. People are chosen at day 181 to 230 and messaged by day 237 at the latest, before buying fades.
+- **Channel:** WhatsApp for the 528 people who opted in, and email for the other 58. The data does not show which works better, and this test will not either, because channel depends on who opted in. A fair comparison would need its own test.
+- **Follow-up:** At most one follow-up in July, at least 14 days after the first message, and only if the customer views something new and has not ordered or returned anything since.
+- **Incentive:** no new discount, only points already earned.
 
-- **Sent:** 1 to 7 July 2026.
-- **Order:** people with a recent view go first, on 1 July (32 in this campaign). Then highest priority first.
-- **How often:** at most two messages in 30 days, at least 14 days apart. The second goes only to people who view something new and have not ordered or returned anything since.
+## How I would measure it
 
-## Channel
+Extra delivered orders per 100 people within 30 days, compared with the held-back half. About 11 of the 586 people messaged are expected to buy anyway.
 
-WhatsApp if the customer opted in (528 people), otherwise email (58). Nothing in the data shows which works better, so this is a test idea and not a finding.
+I would pause the campaign if opt-outs pass 1%.
 
-## Incentive
+## What could change my mind
 
-No new discount. Only a reminder of points already earned.
+- Points are not free. If the reminder makes more people redeem them, that cost has to come out of the result.
+- On real data the window may close earlier, later or more slowly. I would measure it again before using day 260.
 
-## Success metric
+## If it works
 
-Extra orders per 100 people, compared with the held-back group, within 30 days and before day 260.
-
-About 11 of the 586 people in the message group are expected to buy without any message. Only orders above the held-back group count as a result.
-
-## Control group
-
-Customers next to each other in the ranking are paired, and a coin flip decides who gets the message. The other person gets no marketing message for 30 days.
-
-## When a customer leaves
-
-They order, return an item, opt out, or their 30 days end. Stop the whole campaign if opt-outs pass 1%.
-
-## Limits
-
-Points did not bring people back more often in past data (36.3% against 37.7%, p = 0.22), so the reminder is a test. A redeemed point is still a cost to Zouk. The profit model includes only the usual level of points use, so watch it.
+I would test whether the right moment depends on the product. Someone who bought luggage may have a very different reason to return from someone who bought a wallet.

@@ -1,20 +1,29 @@
-# Zouk retention assignment
+# Zouk customer retention
 
 Rishav Singh · December 2026
 
-- Finds which one-order customers are likely to buy again in July 2026, and which ones to leave alone.
-- Picks a product for each of them, and builds four campaigns with real audience files.
-- Holds back half of each campaign at random, so the effect of messages can be measured.
-- Estimates the profit honestly, including when it would lose money.
-- Reruns for a new date with one command.
+I looked at how Zouk could use purchase history and browsing to find customers worth contacting, choose what to show them, and measure whether messages bring extra profitable orders.
+
+## What I found
+
+- Of 50,000 customers, 35,224 have exactly one delivered order. 10,637 of them can be contacted now. Most of the rest have been silent for over 260 days.
+- On the latest past test, the model's top 5,000 held 227 of 307 buyers. A most-recent-first list held 178. Among customers we could contact, it was 174 of 240, against 137.
+- The recommended category matched the next purchase for 42.2% of past buyers, and for 35.1% of those we could contact. A best seller matched about 21%.
+- A buy-one-get-one order brings ₹114 after product cost, with no clear repeat advantage.
+- Four campaigns give a week 1 list of 5,000 customers, with 5,002 held back to compare.
+- If messages lift orders by 10%, week 1 brings about ₹7,800 of extra contribution, before shipping, payment and return-handling costs.
+
+**What I recommend:** start with a pilot, add no new discount, and expand only what brings extra contribution.
 
 *All customers and orders are synthetic. No message has been sent, and no result describes Zouk's real performance.*
 
-AI tools helped plan the work and write the code. I ran every notebook and checked the results.
+**Start here:** [presentation (PDF)](docs/Zouk_Retention_Deck.pdf) · [campaign briefs](docs/) · [validation report](docs/validation_report.md) · [experiment design](docs/experiment_design.md) · [profit model](outputs/commercial/commercial_model.xlsx) · [architecture and roadmap](docs/architecture_and_roadmap.md)
+
+AI tools helped plan the work, write the code and draft the documents. I ran every notebook and reviewed the results.
 
 ## Where to put the data
 
-Unzip the assignment into `data/`, so the seven CSVs sit in `data/Zouk_Candidate_Package/`. Ignore the extra `__MACOSX` folder.
+The assignment files are not included here. Unzip them into `data/`, so the seven CSVs sit in `data/Zouk_Candidate_Package/`. Ignore the extra `__MACOSX` folder.
 
 ```
 unzip ~/Downloads/Zouk_Candidate_Package.zip -d data
@@ -63,7 +72,7 @@ It should report 307 buyers, 134 in the top 1,000 and 227 in the top 5,000.
 
 | The brief asks for | File |
 |---|---|
-| Presentation | `docs/Zouk_Retention_Deck.pptx` |
+| Presentation | `docs/Zouk_Retention_Deck.pptx`, and the same as a PDF |
 | Notebooks and dependencies | `notebooks/`, `requirements.txt`, `config.yaml` |
 | Insight register | `outputs/insight_register.csv` |
 | Data quality summary | `outputs/data_quality_summary.csv` |
@@ -113,7 +122,9 @@ So please do not judge the ranking by the week 1 list alone, because half of the
 
 - **No proof that messages work.** The only past campaign shows no clear effect. The model finds likely buyers, not people who respond to a message.
 - **Week 1 is a small test.** It can only detect a lift of about 32% or more.
-- **The model guesses too high for people who are browsing.** It expects 332 buyers in July. A fair range is 300 to 330.
+- **The model guesses too high for people who are browsing.** It expects 332 buyers in July, or about 302 if browsing stays as weak as it has been.
 - **Some patterns look built in,** such as the hard stop at day 260. They must be measured again on real data.
-- **Profit leaves out shipping, payment fees and returns,** because the data has none.
+- **Profit leaves out the cost of shipping, payment processing and handling returns,** which the data does not give.
+- **Contact history is partly covered.** Anyone messaged in the last 7 days waits. 35 people in the week 1 list had the old welcome message 8 to 13 days before their July date. A shared limit across all campaigns needs the full send history.
+- **Only week 1 of the test is built.** Weekly use needs a memory of past groups and messages.
 - **Channel is a test idea.** Nothing in the data shows whether WhatsApp or email works better.

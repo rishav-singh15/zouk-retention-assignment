@@ -1,6 +1,6 @@
 # Validation report
 
-**The model finds more buyers than a recency list on every past date tested. It guesses too high for customers who are browsing.**
+**The model finds more buyers than a recency list on every past date tested, including among customers we could contact. It guesses too high for customers who are browsing.**
 
 *All customers and orders are synthetic. No message has been sent, and no result describes Zouk's real performance.*
 
@@ -15,7 +15,7 @@ For every customer with exactly one delivered order: will they place an order in
 3. Rank everyone, then count how many real buyers are in the top 5,000.
 
 - The final model learned from 399,882 past checks with 6,076 buyers, on 19 dates from November 2024 to May 2026.
-- Consent and stock were never used, because they are only known for 30 June 2026.
+- Consent and stock were never used by the model, because they are only known for 30 June 2026.
 - The main test date is 19 May 2026. A test on 31 May would miss about 30 buyers whose orders were still pending.
 - 30 June 2025 was kept out of all training.
 
@@ -43,6 +43,20 @@ For every customer with exactly one delivered order: will they place an order in
 | 20 Nov 2025 | 25,505 | 351 | 194 | 199 | 258 | 356 |
 | 18 Feb 2026 | 29,864 | 325 | 146 | 168 | 229 | 346 |
 | 19 May 2026 | 33,520 | 307 | 159 | 178 | 227 | 347 |
+
+## Does it still work for people we could contact?
+
+The results above count everyone, including customers we would never message. Some of those are the easiest to predict, such as people who viewed the same product twice. So the test was repeated without customers who had a pending order, more than 230 days since their last order, two views of the same product, or a message in the last 7 days.
+
+| Test date | Customers | Buyers | Recency, top 5,000 | Model, top 5,000 |
+|---|---:|---:|---:|---:|
+| 30 Jun 2025 | 11,013 | 222 | 128 | 159 |
+| 21 Sep 2025 | 11,039 | 264 | 172 | 186 |
+| 20 Nov 2025 | 11,716 | 272 | 157 | 192 |
+| 18 Feb 2026 | 12,345 | 254 | 137 | 171 |
+| 19 May 2026 | 11,555 | 240 | 137 | 174 |
+
+The model still finds more buyers on all five dates. Past consent is unknown, so this is close to the real campaign audience but not exactly the same.
 
 ## Can the probabilities be trusted?
 
@@ -90,7 +104,7 @@ Across the five dates the model predicted 1,687 buyers, and 1,616 bought.
 | Dormant | 22,386 | 1 |
 | **Total** | **35,224** | **332** |
 
-If browsers keep buying at their recent lower rate, the total would be about 302. **A fair expectation is 300 to 330 buyers.**
+The model expects about 332 buyers. If browsers keep buying at their recent lower rate, the total would be about 302. These are two planning scenarios, not a statistical range.
 
 ## Recommendations
 
@@ -104,7 +118,10 @@ Tested on 3,914 past buyers from 12 dates. A pick is right if any item in their 
 | Full rule, all three picks | 74.9% | 32.7% |
 
 - With a recent view, the product is right 88% of the time. Without one, it is right 5% of the time, so those picks are a sensible guess.
+- **For people we could contact the rates are lower.** Among 3,040 such buyers, the main pick matched the category 35.1% of the time and the exact product 16.2%. The best seller matched 20.6% and 0.9%. One of the three picks matched the category for 73.0%. These are the figures to expect in a campaign.
 - These rates cover people who did buy. They are not conversion rates.
+- Best sellers count every order placed, delivered or not, because they measure demand. Products a customer has already ordered are not picked again as next-category or backup products, even if they were returned.
+- In the past tests, average category margins use the full product list, including later launches. This only affects which next category is picked first.
 - 97 customers get a substitute because the product they viewed is out of stock. That rule came up only once in the past tests, so it is not proven.
 
 ## Limits

@@ -29,10 +29,11 @@ NB1,top3_best_seller_coverage,0.4193,Second orders covered by the three best-sel
 NB1,same_print_share,0.4818,Second orders that keep the first order's print
 NB1,bogo_contribution,113.57,"Average contribution per delivered BOGO order, rupees"
 NB1,one_item_sale_contribution,415.83,The same for one sling or wallet on sale
-NB1,one_item_full_contribution,651.19,The same for one sling or wallet at full price
+NB1,one_item_full_contribution,651.19,The same for one sling or wallet with no promotion
 NB1,bogo_loss_share,0.1823,Share of BOGO orders with negative contribution
 NB1,bogo_break_even,0.2731,Share of BOGO buyers who would need to buy one sale item anyway for BOGO to break even
-NB1,bogo_second_order_full_price,0.6432,Share of BOGO buyers' second orders that are at full price
+NB1,bogo_second_order_no_promotion,0.6432,Share of BOGO buyers' second orders that carry no promotion
+NB1,bogo_second_order_no_promotion_no_points,0.4174,Share of BOGO buyers' second orders with no promotion and no loyalty points
 NB1,return_rate_cod,0.0696,Share of settled COD orders that were returned
 NB1,return_rate_prepaid,0.0351,Share of settled prepaid orders that were returned
 NB1,segment_ready_to_buy,30.0,One-order customers in Ready to buy at the as-of date
@@ -79,12 +80,23 @@ NB2,rec_product_full_rule,0.2603,"Right product for past buyers: Full rule, view
 NB2,rec_category_three_picks,0.7489,"Right category for past buyers: Full rule, all three picks"
 NB2,rec_product_three_picks,0.3273,"Right product for past buyers: Full rule, all three picks"
 NB2,rec_product_with_view,0.8796,Right product when the buyer had a recent view
+NB2,contactable_test_customers,11555.0,Customers we could contact on the main test date
+NB2,contactable_test_buyers,240.0,Buyers among them
+NB2,contactable_top5000_model,174.0,"Buyers in the top 5,000 among customers we could contact, model"
+NB2,contactable_top5000_recency,137.0,"Buyers in the top 5,000 among customers we could contact, recency"
+NB2,contactable_rec_buyers,3040.0,"Past buyers we could have contacted, used to test the recommender"
+NB2,contactable_rec_category_best_seller,0.2062,Right category for past buyers we could contact: Best seller for everyone
+NB2,contactable_rec_product_best_seller,0.0086,Right product for past buyers we could contact: Best seller for everyone
+NB2,contactable_rec_category_full_rule,0.3507,"Right category for past buyers we could contact: Full rule, viewed product first"
+NB2,contactable_rec_product_full_rule,0.1618,"Right product for past buyers we could contact: Full rule, viewed product first"
+NB2,contactable_rec_category_three_picks,0.7303,"Right category for past buyers we could contact: Full rule, all three picks"
+NB2,contactable_rec_product_three_picks,0.2385,"Right product for past buyers we could contact: Full rule, all three picks"
 NB2,rec_product_without_view,0.0487,Right product when the buyer had no recent view
 NB2,picks_viewed_product,1312.0,One-order customers whose main pick came from the rule: viewed product
 NB2,picks_substitute,97.0,One-order customers whose main pick came from the rule: substitute
 NB2,picks_next_category,33815.0,One-order customers whose main pick came from the rule: next category
 NB3,can_be_contacted,10637.0,One-order customers who can be contacted
-NB3,eligible_C1,7251.0,Customers eligible for C1 Second bag
+NB3,eligible_C1,7251.0,Customers eligible for C1 Second purchase
 NB3,week1_message_C1,3200.0,"Week 1 messages, C1"
 NB3,week1_held_back_C1,3200.0,"Week 1 held back, C1"
 NB3,past_buy_rate_C1,0.0233,Past 30-day buy rate of customers like C1
@@ -107,6 +119,7 @@ NB3,week1_email,519.0,Week 1 messages by email
 NB3,buyers_without_message,169.4,Buyers expected in the message group without any message
 NB3,buyers_without_message_if_browsing_stays_low,155.1,"The same, if browsers buy at their recent lower rate"
 NB3,priority_list_overlap,0.5603,Share of the top C1 list that stays the same under the other lift assumption
+NB3,messaged_within_14_days_of_welcome,35.0,Week 1 people who had the old welcome message less than 14 days before their July message
 NB3,month_messages,7365.0,"Messages in July, weeks 2 to 4 estimated"
 NB3,smallest_gap_points,1.09,"Smallest gap week 1 can detect, percentage points"
 NB3,smallest_lift,0.321,The same as a lift
@@ -123,5 +136,5 @@ NB3,profit_no_discount_lift_20,20652.0,"Week 1 extra contribution at a 20% lift,
 NB3,profit_coupon_lift_20,321.0,"Week 1 extra contribution at a 20% lift, with coupon, rupees"
 NB3,profit_no_discount_lift_30,33528.0,"Week 1 extra contribution at a 30% lift, no discount, rupees"
 NB3,profit_coupon_lift_30,11503.0,"Week 1 extra contribution at a 30% lift, with coupon, rupees"
-NB3,cost_of_holding_back,13100.0,"Contribution missed by holding back, if the true lift is 10%, rupees"
+NB3,cost_of_holding_back,13100.0,"Extra contribution from also messaging the held-back group, if the contact limit were lifted and the true lift is 10%, rupees"
 NB3,cost_of_holding_back_net,7998.0,"The same, after the message cost saved, rupees"

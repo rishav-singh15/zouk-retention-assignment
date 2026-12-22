@@ -1,35 +1,25 @@
-# C2 Repeat buyers
+# C2: Keeping recent repeat buyers engaged
 
-**Reach recent repeat buyers with a next product based on their latest order.**
+*Synthetic data. No message has been sent.*
 
-*All customers and orders are synthetic. No message has been sent, and no result describes Zouk's real performance.*
+**Goal:** the next order from customers who already know the brand.
 
-## Objective
+## Why I would test this
 
-The next delivered order.
+Repeat buyers are 24% of customers and bring 45% of contribution. That is a reason to be careful with them, not to message them more.
 
-## Supporting evidence
+My starting idea is that a relevant suggestion is more useful to these customers than a general promotion. Many of them would order again anyway, so this campaign has to prove that it adds something.
 
-- Repeat buyers are 24% of customers and bring 45% of contribution.
-- 6.3% reorder within 30 days when their last order was within 90 days. For customers like those in C1 it is 2.3%.
+## What the data suggests
 
-These are links, not causes.
+- 6.3% reorder within 30 days when their last order was in the past 90 days. For customers like those in C1 it is 2.3%.
+- The more recent the last order, the higher the rate: 16.6% in the first two weeks, and about 3% after a month.
 
-## Who is in
+## Audience
 
-- Two or more delivered orders
-- Last order, of any status, within the past 90 days
+**Included:** two or more delivered orders, with the last order of any status in the past 90 days.
 
-## Who is out
-
-- An order is still pending
-- No WhatsApp or email consent
-- Messaged between 24 and 30 June 2026
-- Viewed the same product twice since the last order. 95% of such customers bought within 30 days without this campaign
-
-Each customer fits only one campaign, so nobody can get two competing messages.
-
-## Audience size
+**Left out:** customers with a pending order, no WhatsApp or email consent, a marketing message between 24 and 30 June 2026, or two views of the same product since their last order.
 
 | Group | Customers |
 |---|---:|
@@ -37,44 +27,33 @@ Each customer fits only one campaign, so nobody can get two competing messages.
 | Message in week 1 | 922 |
 | Held back at random | 923 |
 
-**Week 1 pool:** Everyone eligible.
+Customer list: `outputs/campaigns/C2_audience.csv`
 
-Audience file: `outputs/campaigns/C2_audience.csv`
+Everyone eligible enters in week 1.
 
-## Product
+## What they would see
 
-The same rules as C1, using their latest delivered order as the starting point.
+The same rules as C1, starting from their latest delivered order. The most common main picks are Everyday Tote 34%, Handbag 32%, Flap Sling 12%.
 
-Most common main picks in week 1: Everyday Tote 34%, Handbag 32%, Flap Sling 12%.
+## Timing, channel and frequency
 
-## Timing
+- **When:** 1 to 4 July 2026. Their recent orders put them near the top of the sending list.
+- **Channel:** WhatsApp for the 832 people who opted in, and email for the other 90. The data does not show which works better, and this test will not either, because channel depends on who opted in. A fair comparison would need its own test.
+- **Follow-up:** At most one follow-up in July, at least 14 days after the first message, and only if the customer views something new and has not ordered or returned anything since.
+- **Incentive:** none.
 
-- **Sent:** 1 to 4 July 2026.
-- **Order:** people with a recent view go first, on 1 July (59 in this campaign). Then highest priority first.
-- **How often:** at most two messages in 30 days, at least 14 days apart. The second goes only to people who view something new and have not ordered or returned anything since.
+## How I would measure it
 
-## Channel
+Extra delivered orders per 100 people within 30 days, compared with the held-back half. About 57 of the 922 people messaged are expected to buy anyway, the highest share of the four campaigns. One person has no partner in the pairing, is held back, and is reported separately.
 
-WhatsApp if the customer opted in (832 people), otherwise email (90). Nothing in the data shows which works better, so this is a test idea and not a finding.
+I would pause the campaign if opt-outs pass 1%.
 
-## Incentive
+## What could change my mind
 
-None. No new discount.
+- The next-category rules come from first and second orders. They may not hold for a third or fourth, so I would check these picks separately.
+- These customers are ranked by a simple past rate, not by the model.
+- If opt-outs are higher here than in the other campaigns, I would stop. Losing a loyal customer's consent could cost more than one extra order brings.
 
-## Success metric
+## If it works
 
-Extra orders per 100 people, compared with the held-back group, within 30 days.
-
-About 57 of the 922 people in the message group are expected to buy without any message. Only orders above the held-back group count as a result.
-
-## Control group
-
-Customers next to each other in the ranking are paired, and a coin flip decides who gets the message. The other person gets no marketing message for 30 days.
-
-## When a customer leaves
-
-They order, return an item, opt out, or their 30 days end. Stop the whole campaign if opt-outs pass 1%.
-
-## Limits
-
-Many of these customers would reorder anyway. A high buy rate in this group is not proof that the message works. They are ranked by a simple past rate for their recency, not by the model.
+I would build recommendations that change with the whole purchase history, and test whether these customers like being introduced to new prints and categories.

@@ -1,6 +1,6 @@
 # Experiment design and commercial model
 
-**Half of every campaign is held back at random, because nobody yet knows whether messages create orders.**
+**Half of every campaign is held back at random, to find out whether messages create orders.**
 
 *All customers and orders are synthetic. No message has been sent, and no result describes Zouk's real performance.*
 
@@ -17,19 +17,19 @@ The only past campaign shows no clear effect. 4.82% of customers assigned to the
 | Eligible, quiet for 31 to 230 days | Part of the week 1 pool | Few buy on their own, so there is room to help | Test |
 | Dormant, over 260 days | 22,386 | Almost nobody buys | No message |
 
-A high chance of buying does not mean a high response to a message. The test is the only way to tell them apart.
+A high chance of buying does not mean a high response to a message. A randomised test is what tells them apart.
 
 ## The design
 
 - **Unit:** the customer.
 - **Eligible:** everyone in the week 1 pool of campaigns C1 to C4. That is 10,002 customers.
-- **Allocation:** customers next to each other in each campaign's ranking are paired. A coin flip decides who gets the message. Someone left without a partner is held back.
+- **Allocation:** customers next to each other in each campaign's ranking are paired. A coin flip decides who gets the message. C2 and C3 each have one person without a partner, who is held back.
 - **Result:** 5,000 get a message and 5,002 are held back. On all seven traits checked, such as chance of buying and days since last order, the two groups look alike.
 - **Reproducible:** the flips use a fixed seed, and `outputs/experiment/group_assignment.csv` records every customer's group. Keep this file.
 
 | Campaign | Message | Held back |
 |---|---:|---:|
-| C1 Second bag | 3,200 | 3,200 |
+| C1 Second purchase | 3,200 | 3,200 |
 | C2 Repeat buyers | 922 | 923 |
 | C3 BOGO buyers | 292 | 293 |
 | C4 Closing window | 586 | 586 |
@@ -37,10 +37,11 @@ A high chance of buying does not mean a high response to a message. The test is 
 ## What is measured
 
 - **Main measure:** the share of customers with a delivered order within 30 days, comparing everyone *as assigned*, even if a message failed to send.
-- **Second measure:** contribution per customer, after message and discount cost.
+- **Second measure:** contribution per customer, after every message and discount cost in the 30 days, follow-ups included.
+- **Who is compared:** the 5,000 randomised pairs. The two people without a partner are reported separately.
 - **Window:** 1 to 30 July, plus 12 days for orders to be delivered or returned. Final result on 11 August 2026 for week 1.
 - **Guardrails:** opt-outs, complaints and returned orders.
-- **Model against recency:** every C1 customer in the test has both ranks stored. The same test can then show which ranking finds people who respond.
+- **Model against recency:** both ranks are stored for every C1 customer, but only for exploring. The model already chose who is in the test, so a fair comparison of the two lists needs its own experiment, with customers randomly given to one approach or the other.
 
 ## What the test can detect
 
@@ -55,11 +56,27 @@ Without a message, about 3.4% of the message group is expected to buy. With 80% 
 | 40% | 3,400 |
 
 - **Week 1 alone can only detect a lift of about 32%** (1.1 points). A smaller real effect would probably be missed.
-- A 20% lift needs about 12,300 in each group. New customers add only about 940 to each group in a normal month. So everyone still eligible must be drawn again each month, with a fresh coin flip, and two or three months combined.
+- A 20% lift needs about 12,300 separate customers in each group.
+
+### Week 1 is a pilot
+
+A plain message pays for itself at a 4% lift, but week 1 can only detect about 32%. So a profitable effect could easily be missed. I would use week 1 to check the audience, the sending, opt-outs and the direction of the effect. An unclear result means keep testing, not stop.
+
+### Adding later waves
+
+New customers add only about 940 to each group in a normal month. Drawing the same customers again would add more, but then one person counts more than once, and an earlier message may still affect them. If more waves are needed, I would:
+
+- keep each customer's group until their 30 days are over, so no two tests overlap
+- record every past message and group
+- allow for repeated customers when working out the range
+
+How long this takes depends on how many separate customers are available, so no fixed number of months is promised.
 
 ## Keeping the test clean
 
 - One campaign per customer, and a customer's group never changes during the month.
+- **First message:** nobody who had a marketing message between 24 and 30 June. **After that:** at most one follow-up in July, at least 14 days later.
+- 35 people in week 1 had the old welcome message 8 to 13 days before their July date. The 7-day rule allows this. Before going live, one limit across all of Zouk's campaigns should use the full send history.
 - People held back get no marketing message for 30 days. Order updates and service messages continue.
 - Do not send general broadcasts to either group, or send them to both.
 - Do not build advertising audiences from the message list. Ads would then reach only one group.
@@ -72,7 +89,7 @@ Without a message, about 3.4% of the message group is expected to buy. With 80% 
 |---|---|
 | **Scale** | The whole 95% range for extra contribution per customer is above zero |
 | **Stop a campaign** | Opt-outs pass 1%, or the range rules out the 4% lift needed to break even |
-| **Keep testing** | Anything in between |
+| **Keep testing** | Anything in between, which is the most likely outcome of week 1 |
 
 ## Attributed is not incremental
 
@@ -95,14 +112,16 @@ These lifts are scenarios, not forecasts.
 | 20% | 34 | ₹52,800 | ₹27,000 | ₹5,100 | ₹20,700 | ₹300 |
 | 30% | 51 | ₹79,200 | ₹40,600 | ₹5,100 | ₹33,500 | ₹11,500 |
 
-- **Assumptions:** 5,000 messages at ₹1.02 each, 169 buyers without any message, ₹1,558 net revenue and ₹798 product cost per order.
+- **Assumptions:** 5,000 first messages at ₹1.02 each (the published WhatsApp rate for India of ₹0.8631 plus 18% GST, also used for email), 169 buyers without any message, ₹1,558 net revenue and ₹798 product cost per order.
 - **Break-even:** a 4.0% lift with no discount, and 19.7% with a ₹100 coupon. Most coupons would go to people who were buying anyway.
 - **If browsers stay weak,** about 155 would buy without a message, and profit at a 10% lift falls to about ₹6,700.
-- **Not included:** shipping, payment fees and returns, because the data has none. Real profit would be lower. The Excel file has a cell for them.
+- **Not included:** the cost of shipping, payment processing and handling returns, which the data does not give. Real profit would be lower. The Excel file has a cell for it. Follow-ups are also left out, and would add about ₹300.
 - **Opt-outs** are counted as people, not rupees. For the 3,200 messages in C1, the 1% stop rule means 32 people.
 
 Live version: `outputs/commercial/commercial_model.xlsx`
 
 ## What holding people back costs
 
-If messages really lift orders by 10%, holding back 5,002 people misses about ₹13,100 of contribution, or about ₹8,000 after the message cost saved. If messages do not work, it costs nothing. In return, Zouk learns whether to keep sending them.
+Under the 5,000 limit, the held-back people could not have been messaged as well, so the cost is small. The main trade-off is that some lower-ranked customers get a message in place of higher-ranked ones.
+
+If the limit were lifted and messages really lift orders by 10%, messaging them too would add about ₹13,100 of contribution, or about ₹8,000 after message costs. In return for holding back, Zouk learns whether to keep sending.
