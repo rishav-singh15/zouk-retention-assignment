@@ -142,6 +142,3 @@ python check_july.py --orders data/Zouk_Candidate_Package/orders.csv --decisions
 - **Contact history is only partly covered.** Anyone messaged in the previous 7 days is left out. However, 35 people in the week 1 list received the old welcome message 8 to 13 days before their planned date.
 - **Only the first week of the test is built.** Running it every week would require a record of past groups and messages, as described in the [architecture report](docs/architecture_and_roadmap.md).
 
-## Use of AI
-
-I used AI tools to help plan the work, write the code and draft the documents. I ran every notebook and reviewed the results.
